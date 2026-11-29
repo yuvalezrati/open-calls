@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T05:20:10Z",
+  "updatedAt": "2026-11-29T05:19:48Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -1507,6 +1507,54 @@
       "verified": true,
       "status": "open",
       "addedAt": "2026-11-25"
+    },
+    {
+      "id": "are-2027-off-grid",
+      "title": "ARE 2027: OFF GRID, תערוכת מחקר אמנותי",
+      "org": "WIRE by FilmEU, האקדמיה לאמנויות הבמה בברטיסלבה (VŠMU)",
+      "url": "https://www.ulusofona.pt/en/news/are-2027-open-call",
+      "deadline": "2026-12-13",
+      "region": "abroad",
+      "place": "ברטיסלבה, סלובקיה",
+      "type": "exhibition",
+      "fee": "free",
+      "desc": "קול קורא לעבודות מחקר אמנותי בווידאו, אנימציה, תיעוד, דימוי נע, מדיה ומיצב, בנושא OFF GRID. העבודות הנבחרות יוצגו בנובה טרז'ניצה בברטיסלבה באפריל–מאי 2027, עם החזר נסיעה ולינה עד 300 אירו לפרויקט.",
+      "tags": [
+        "דימוי נע",
+        "מחקר אמנותי",
+        "ללא דמי הגשה"
+      ],
+      "topics": [
+        "video",
+        "newmedia",
+        "sound"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-11-29"
+    },
+    {
+      "id": "decagon-what-the-streets-hold",
+      "title": "What the Streets Hold, תחרות צילום רחוב",
+      "org": "Decagon Gallery",
+      "url": "https://www.artrabbit.com/artist-opportunities/2027/january/what-the-streets-hold",
+      "deadline": "2027-01-15",
+      "region": "online",
+      "place": "",
+      "type": "prize",
+      "fee": "paid",
+      "feeNote": "25$ עד 4 תמונות, 5$ לכל תמונה נוספת",
+      "desc": "תחרות צילום רחוב פתוחה לצלמים מכל העולם. פרסים בסך 1,000$, תערוכה מקוונת בגלריה בפברואר–אפריל 2027 ופרסום בקטלוג.",
+      "tags": [
+        "צילום רחוב",
+        "תערוכה מקוונת"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-11-29"
     }
   ]
 }
