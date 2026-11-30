@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T05:19:48Z",
+  "updatedAt": "2026-11-30T05:20:35Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -1555,6 +1555,51 @@
       "verified": false,
       "status": "open",
       "addedAt": "2026-11-29"
+    },
+    {
+      "id": "aftermath-project-2026-grant",
+      "title": "מענק The Aftermath Project 2026",
+      "org": "The Aftermath Project",
+      "url": "https://theaftermathproject.org/application/2026-post-conflict-grant-application",
+      "deadline": "2026-12-01",
+      "region": "online",
+      "place": "",
+      "type": "grant",
+      "fee": "free",
+      "desc": "מענק לצלמים מכל העולם לפרויקט תיעודי על השלכותיו של סכסוך או מלחמה. זוכה אחד מקבל 25,000$, וארבעה פיינליסטים נבחרים.",
+      "tags": [
+        "צילום תיעודי",
+        "ללא דמי הגשה"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "rps-ipe-168",
+      "title": "RPS International Photography Exhibition 168",
+      "org": "The Royal Photographic Society",
+      "url": "https://rps.org/ipe168/",
+      "deadline": "2026-12-15",
+      "region": "abroad",
+      "place": "בריטניה",
+      "type": "exhibition",
+      "fee": "paid",
+      "feeNote": "הגשה ראשונה חינם, אחריה כ־20–35 ליש״ט",
+      "desc": "התערוכה הבינלאומית הוותיקה של החברה המלכותית לצילום, פתוחה לצלמים בכל רמה. העבודות הנבחרות מוצגות בתערוכה, ויש פרסים, פרס לצלמים עד גיל 30 ופרסום בכתב העת של החברה.",
+      "tags": [
+        "תערוכה קבוצתית",
+        "פרסים"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-11-30"
     }
   ]
 }
