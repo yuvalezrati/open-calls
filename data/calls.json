@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:19:35Z",
+  "updatedAt": "2026-12-02T05:19:55Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -1162,8 +1162,9 @@
         "newmedia"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-11-12"
+      "status": "recurring",
+      "addedAt": "2026-11-12",
+      "lastDeadline": "1.12.26"
     },
     {
       "id": "emmanuel-college-ecar-2027",
@@ -1578,8 +1579,9 @@
         "photo"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-11-30"
+      "status": "recurring",
+      "addedAt": "2026-11-30",
+      "lastDeadline": "1.12.26"
     },
     {
       "id": "rps-ipe-168",
