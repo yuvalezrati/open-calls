@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T05:19:55Z",
+  "updatedAt": "2026-12-03T05:20:14Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -1649,6 +1649,56 @@
       "verified": false,
       "status": "open",
       "addedAt": "2026-12-01"
+    },
+    {
+      "id": "sony-future-filmmaker-awards-2027",
+      "title": "Sony Future Filmmaker Awards 2027",
+      "org": "Sony ו־Creo Arts",
+      "url": "https://www.sonyfuturefilmmakerawards.com/",
+      "deadline": "2026-12-15",
+      "region": "online",
+      "place": "",
+      "type": "prize",
+      "fee": "free",
+      "desc": "תחרות סרטים קצרים בינלאומית בקטגוריות עלילתי, תיעודי, אנימציה, אימרסיבי, סטודנטים ופורמט אנכי. זוכים מקבלים עד 5,000 דולר וציוד צילום, והמגיעים לרשימה הקצרה מוטסים לתוכנית בת ארבעה ימים באולפני סוני בלוס אנג׳לס.",
+      "tags": [
+        "וידאו",
+        "סרט קצר",
+        "פרס כספי"
+      ],
+      "topics": [
+        "video"
+      ],
+      "verified": true,
+      "status": "open",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "ren-air-2026",
+      "title": "ren AiR, תוכנית אמן בית",
+      "org": "ren",
+      "url": "https://www.ren.global/air",
+      "deadline": "2026-12-31",
+      "region": "online",
+      "place": "",
+      "type": "grant",
+      "fee": "unknown",
+      "desc": "תוכנית מקוונת ללא מיקום קבוע, פתוחה לאמנים מכל העולם, בארבע קטגוריות ובהן צילום וסרט. בכל קטגוריה פרס של 5,000 דולר לפרויקט ושני פרסים של 2,000 דולר, והזוכים מתעדים את תהליך העבודה בפלטפורמה.",
+      "tags": [
+        "מענק",
+        "צילום",
+        "סרט"
+      ],
+      "topics": [
+        "photo",
+        "video",
+        "painting",
+        "sculpture",
+        "performance"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-03"
     }
   ]
 }
