@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:20:14Z",
+  "updatedAt": "2026-12-04T05:19:59Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -1375,8 +1375,9 @@
         "photo"
       ],
       "verified": true,
-      "status": "open",
-      "addedAt": "2026-11-21"
+      "status": "recurring",
+      "addedAt": "2026-11-21",
+      "lastDeadline": "3.12.26"
     },
     {
       "id": "air-insilo-2027",
@@ -1699,6 +1700,73 @@
       "verified": false,
       "status": "open",
       "addedAt": "2026-12-03"
+    },
+    {
+      "id": "benjamin-gallery-new-exhibitions",
+      "title": "קול קורא לתערוכות חדשות, גלריה בנימין",
+      "org": "גלריה בנימין",
+      "url": "https://www.erev-rav.com/archives/63379",
+      "deadline": null,
+      "region": "il",
+      "place": "",
+      "type": "exhibition",
+      "fee": "unknown",
+      "desc": "קול קורא לתערוכה קבוצתית חדשה שמשקפת אמנות עכשווית ישראלית ובינלאומית. התערוכה מתוכננת ל־2028–2029, עם אפשרות להקדים ל־2027.",
+      "tags": [
+        "תערוכה קבוצתית"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "studio-18-petah-tikva-2027",
+      "title": "סטודיו 18, מחזור 2027",
+      "org": "סטודיו 18 ומוזיאון פתח תקווה לאמנות",
+      "url": "https://www.erev-rav.com/archives/63377",
+      "deadline": null,
+      "region": "il",
+      "place": "פתח תקווה",
+      "type": "residency",
+      "fee": "unknown",
+      "desc": "תוכנית שהות שנתית לאמנים עצמאיים בסטודיו 18 בפתח תקווה, בשיתוף מוזיאון פתח תקווה לאמנות.",
+      "tags": [
+        "סטודיו",
+        "שהות אמן"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "mamidakis-art-prize-2027",
+      "title": "Art Prize 2027, קרן ממידאקיס",
+      "org": "G. & A. Mamidakis Foundation",
+      "url": "https://gnamamidakisfoundation.org/en/vraveio-technis/",
+      "deadline": "2026-12-30",
+      "region": "abroad",
+      "place": "יוון",
+      "type": "prize",
+      "fee": "unknown",
+      "desc": "פרס של 15,000 אירו להצבה גדולה בחוץ באגיוס ניקולאוס שבכרתים, שתוצג דרך קבע באוסף הקרן. הקרן מכסה את כל עלויות ההפקה וההצבה, ופתוח לאמנים מכל העולם.",
+      "tags": [
+        "פרס כספי",
+        "הצבה בחוץ"
+      ],
+      "topics": [
+        "sculpture",
+        "sound",
+        "public"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-04"
     }
   ]
 }
