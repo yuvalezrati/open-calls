@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T05:19:59Z",
+  "updatedAt": "2026-12-05T05:19:31Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -1767,6 +1767,32 @@
       "verified": false,
       "status": "open",
       "addedAt": "2026-12-04"
+    },
+    {
+      "id": "idea-vila-damer-prize-2027",
+      "title": "פרס האמנות החזותית IDEA – Vila d'Amer",
+      "org": "IDEA",
+      "url": "https://www.ideagc.com/en/idea-mundoarti/",
+      "deadline": "2027-01-10",
+      "region": "abroad",
+      "place": "ספרד",
+      "type": "prize",
+      "fee": "unknown",
+      "desc": "פרס בינלאומי לאמנות חזותית בכל המדיומים. פרסים של 3,500 ו־1,500 אירו, והעבודות הזוכות נרכשות לאוסף.",
+      "tags": [
+        "פרס כספי",
+        "בינלאומי"
+      ],
+      "topics": [
+        "any",
+        "photo",
+        "painting",
+        "sculpture",
+        "video"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-05"
     }
   ]
 }
