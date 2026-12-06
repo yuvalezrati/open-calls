@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T05:19:31Z",
+  "updatedAt": "2026-12-06T05:14:49Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -1793,6 +1793,56 @@
       "verified": false,
       "status": "open",
       "addedAt": "2026-12-05"
+    },
+    {
+      "id": "fawc-visual-arts-fellowship-2027",
+      "title": "מלגת אמנות חזותית, Fine Arts Work Center 2027–2028",
+      "org": "Fine Arts Work Center",
+      "url": "https://fawc.org/apply/",
+      "deadline": "2027-02-07",
+      "region": "abroad",
+      "place": "פרובינסטאון, ארה״ב",
+      "type": "residency",
+      "fee": "paid",
+      "feeNote": "דמי הגשה של כ־65$",
+      "desc": "רזידנסי של שבעה חודשים (אוקטובר–אפריל) לאמנים חזותיים. דירה מרוהטת, סטודיו נפרד ומלגה חודשית.",
+      "tags": [
+        "רזידנסי ממומן",
+        "מלגה חודשית"
+      ],
+      "topics": [
+        "any",
+        "photo",
+        "painting",
+        "sculpture",
+        "video"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-06"
+    },
+    {
+      "id": "innovate-grants-fall-2026",
+      "title": "Innovate Grants לאמנות וצילום, סתיו 2026",
+      "org": "Innovate Grant",
+      "url": "https://innovateartistgrants.org",
+      "deadline": "2026-12-15",
+      "region": "online",
+      "place": "",
+      "type": "grant",
+      "fee": "unknown",
+      "desc": "מענק רבעוני בינלאומי: 1,800$ לאמן חזותי אחד ו־1,800$ לצלם אחד, ועוד ציונים לשבח.",
+      "tags": [
+        "מענק כספי",
+        "בינלאומי"
+      ],
+      "topics": [
+        "photo",
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-06"
     }
   ]
 }
