@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T05:14:49Z",
+  "updatedAt": "2026-12-07T05:14:53Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -649,8 +649,8 @@
         "קהילה"
       ],
       "verified": false,
-      "status": "open",
-      "lastDeadline": null,
+      "status": "recurring",
+      "lastDeadline": "6.12.26",
       "addedAt": "2026-11-09",
       "id": "neve-shalom-residency-2027",
       "title": "רזידנסי אמנים בנווה שלום 2027–2028",
@@ -715,13 +715,13 @@
       ]
     },
     {
-      "feeNote": "",
+      "feeNote": "40 אירו דמי הגשה",
       "tags": [
         "2,500$"
       ],
       "verified": false,
-      "status": "open",
-      "lastDeadline": null,
+      "status": "recurring",
+      "lastDeadline": "6.12.26",
       "addedAt": "2026-11-09",
       "id": "material-works-award-2026",
       "title": "Material Works Art Award 2026",
@@ -731,7 +731,7 @@
       "region": "online",
       "place": "",
       "type": "prize",
-      "fee": "unknown",
+      "fee": "paid",
       "desc": "פרס רכישה של 2,500$ ועבודה שנכנסת לאוסף. פתוח לאמנים מגיל 18 מכל העולם, כולל ציור וצילום.",
       "topics": [
         "painting",
@@ -1843,6 +1843,59 @@
       "verified": false,
       "status": "open",
       "addedAt": "2026-12-06"
+    },
+    {
+      "id": "ox-bow-summer-fellowship-2027",
+      "title": "Ox-Bow Summer Fellowship 2027",
+      "org": "Ox-Bow School of Art & Artists' Residency",
+      "url": "https://www.ox-bow.org/fellowship-program",
+      "deadline": "2027-01-03",
+      "region": "abroad",
+      "place": "ארה״ב",
+      "type": "residency",
+      "fee": "unknown",
+      "feeNote": "",
+      "desc": "מלגת קיץ של 12 שבועות (3.6–28.8.2027) לשמונה־עשר אמנים בסוגטאק, מישיגן. כוללת סטודיו, לינה וכל הארוחות, מלגה של 300$ לשבוע, החזר נסיעות ותערוכות, בתמורה לכ־20 שעות עבודה בשבוע בקמפוס.",
+      "tags": [
+        "מלגה",
+        "לינה",
+        "צילום"
+      ],
+      "topics": [
+        "any",
+        "photo",
+        "painting",
+        "sculpture"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "gleam-2027-light-art",
+      "title": "GLEAM 2027: מיצבי אור",
+      "org": "Olbrich Botanical Gardens",
+      "url": "https://www.olbrichgleam.org/submit-a-proposal",
+      "deadline": "2027-01-06",
+      "region": "abroad",
+      "place": "ארה״ב",
+      "type": "exhibition",
+      "fee": "unknown",
+      "feeNote": "",
+      "desc": "קול קורא להצעות למיצבי אור זמניים בקנה מידה גדול בגן הבוטני במדיסון, ויסקונסין. העבודות יוצגו בין 28.8 ל־23.10.2027.",
+      "tags": [
+        "אור",
+        "מיצב",
+        "חלל ציבורי"
+      ],
+      "topics": [
+        "newmedia",
+        "public",
+        "sculpture"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-07"
     }
   ]
 }
