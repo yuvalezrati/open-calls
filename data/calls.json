@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:14:32Z",
+  "updatedAt": "2026-12-09T05:19:44Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -1896,6 +1896,27 @@
       "verified": false,
       "status": "open",
       "addedAt": "2026-12-07"
+    },
+    {
+      "id": "cove-park-awarded-residencies-2027-28",
+      "title": "Cove Park Awarded Residencies 2027–28",
+      "org": "Cove Park",
+      "url": "https://covepark.org/awarded-residencies-2027-2028/",
+      "deadline": "2026-12-11",
+      "region": "abroad",
+      "place": "סקוטלנד",
+      "type": "residency",
+      "fee": "free",
+      "desc": "רזידנסי ממומן במרכז האמנויות Cove Park בסקוטלנד. כולל מימון ולפי הצורך גם החזר נסיעה, ויזה וחומרים.",
+      "tags": [
+        "רזידנסי ממומן"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-09"
     }
   ]
 }
