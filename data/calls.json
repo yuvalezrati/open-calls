@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T05:14:27Z",
+  "updatedAt": "2026-12-11T05:14:45Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -1284,8 +1284,9 @@
         "photo"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-11-17"
+      "status": "recurring",
+      "addedAt": "2026-11-17",
+      "lastDeadline": "10.12.26"
     },
     {
       "id": "davinci-residency-2027",
@@ -1917,6 +1918,29 @@
       "verified": false,
       "status": "open",
       "addedAt": "2026-12-09"
+    },
+    {
+      "id": "single-channel-vt-2027",
+      "title": "Single Channel 2027: LIGHT, פסטיבל וידאו בינלאומי",
+      "org": "Snake House VT",
+      "url": "https://form.jotform.com/263233653139154",
+      "deadline": "2027-01-20",
+      "region": "abroad",
+      "place": "ורמונט ומיין, ארה״ב",
+      "type": "festival",
+      "fee": "paid",
+      "feeNote": "15 דולר",
+      "desc": "קול קורא בינלאומי לעבודות וידאו קצרות בנושא אור, פתוח לכל הסגנונות. העבודות שנבחרות מוקרנות בפסטיבל בברלינגטון (מרץ 2027) ובבלפסט, מיין (אפריל 2027).",
+      "tags": [
+        "וידאו ארט",
+        "הקרנה"
+      ],
+      "topics": [
+        "video"
+      ],
+      "verified": true,
+      "status": "open",
+      "addedAt": "2026-12-11"
     }
   ]
 }
