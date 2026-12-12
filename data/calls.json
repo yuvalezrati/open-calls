@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T05:14:45Z",
+  "updatedAt": "2026-12-12T05:19:30Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -743,8 +743,8 @@
       "feeNote": "",
       "tags": [],
       "verified": false,
-      "status": "open",
-      "lastDeadline": null,
+      "status": "recurring",
+      "lastDeadline": "9.12.26",
       "addedAt": "2026-11-09",
       "id": "elsehere-open-call",
       "title": "ELSEHERE, קול קורא פתוח",
@@ -1916,8 +1916,9 @@
         "any"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-12-09"
+      "status": "recurring",
+      "addedAt": "2026-12-09",
+      "lastDeadline": "11.12.26"
     },
     {
       "id": "single-channel-vt-2027",
@@ -1941,6 +1942,54 @@
       "verified": true,
       "status": "open",
       "addedAt": "2026-12-11"
+    },
+    {
+      "id": "rosenblatt-prize",
+      "title": "פרס אן ואריה רוזנבלט לאמנות חזותית בישראל",
+      "org": "אן ואריה רוזנבלט ובית האמנים תל אביב",
+      "url": "https://www.rosenblattartprize.com/application",
+      "deadline": null,
+      "region": "il",
+      "place": "תל אביב",
+      "type": "prize",
+      "fee": "free",
+      "feeNote": "",
+      "desc": "פרס שנתי לאמן/ית פעיל/ה שחי/ה בישראל, לפחות 8 שנים אחרי סיום הלימודים. 40,000 ש״ח (מהם 15,000 פרס כספי), תערוכת יחיד בגלריה העליונה של בית האמנים בתל אביב וקטלוג.",
+      "tags": [
+        "תערוכת יחיד",
+        "קטלוג"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": true,
+      "status": "recurring",
+      "lastDeadline": "27.1.26",
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "wellcome-photography-prize",
+      "title": "Wellcome Photography Prize",
+      "org": "Wellcome",
+      "url": "https://petapixel.com/2026/07/14/this-free-to-enter-photo-competition-has-a-70000-total-prize-fund/",
+      "deadline": null,
+      "region": "online",
+      "place": "",
+      "type": "prize",
+      "fee": "free",
+      "feeNote": "",
+      "desc": "פרס צילום בינלאומי בלי דמי הגשה, פתוח לכולם בכל העולם. שלושה זוכים בקטגוריות מקבלים 10,000 ליש״ט כל אחד, ושאר הפיינליסטים 1,000 ליש״ט.",
+      "tags": [
+        "ללא דמי הגשה",
+        "בינלאומי"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "recurring",
+      "lastDeadline": "21.10.26",
+      "addedAt": "2026-12-12"
     }
   ]
 }
