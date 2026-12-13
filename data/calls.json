@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:19:30Z",
+  "updatedAt": "2026-12-13T05:14:46Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -1990,6 +1990,51 @@
       "status": "recurring",
       "lastDeadline": "21.10.26",
       "addedAt": "2026-12-12"
+    },
+    {
+      "id": "rebecca-collins-sound-art-2027",
+      "title": "קול קורא לאמנות סאונד, סדנת רבקה קולינס השלישית",
+      "org": "CSIC, מדריד",
+      "url": "https://projects.ift.uam-csic.es/jas_rebeccacollins/en/sound-art-call/",
+      "deadline": "2027-01-15",
+      "region": "abroad",
+      "place": "ספרד",
+      "type": "exhibition",
+      "fee": "free",
+      "desc": "קול קורא בינלאומי ליצירות סאונד סטריאו עד 7 דקות בנושאי אקולוגיה, גאופוליטיקה ומפות צליל. יצירות נבחרות יושמעו בסדנה במדריד, ייתכן גם בסינמטק מטדרו ובשידור ברדיו.",
+      "tags": [
+        "סאונד",
+        "ללא תשלום"
+      ],
+      "topics": [
+        "sound"
+      ],
+      "verified": true,
+      "status": "open",
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "sound-maps-duets-2027",
+      "title": "Sound Maps | Duets",
+      "org": "Dyski",
+      "url": "https://soundmaps.dyski.co",
+      "deadline": "2027-01-03",
+      "region": "online",
+      "place": "",
+      "type": "publication",
+      "fee": "free",
+      "desc": "שיתוף פעולה מרחוק עם יוצר.ת מצד אחר של העולם על פי פרטיטורה גרפית שנבנית ממפות של שני המקומות. היצירות ייצאו באלבום חינמי בפברואר 2027.",
+      "tags": [
+        "סאונד",
+        "אונליין",
+        "ללא תשלום"
+      ],
+      "topics": [
+        "sound"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-13"
     }
   ]
 }
