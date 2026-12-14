@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T05:14:46Z",
+  "updatedAt": "2026-12-14T05:14:27Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -1536,8 +1536,9 @@
         "sound"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-11-29"
+      "status": "recurring",
+      "addedAt": "2026-11-29",
+      "lastDeadline": "13.12.26"
     },
     {
       "id": "decagon-what-the-streets-hold",
