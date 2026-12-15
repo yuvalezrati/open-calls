@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T05:14:27Z",
+  "updatedAt": "2026-12-15T05:32:24Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -918,7 +918,7 @@
       "place": "",
       "type": "grant",
       "fee": "free",
-      "desc": "תמיכה בפרויקטים של אמנים חזותיים עכשוויים בישראל. מגישים PDF עם תיאור הפרויקט, תמונות, תקציב, ביוגרפיה ותיק עבודות.",
+      "desc": "תמיכה של 10,000–30,000 ש״ח בפרויקט חדש של אמנים חזותיים בישראל שיוצג ב־2027, משולמת למוסד המארח. צריך הזמנה ממוסד ללא כוונת רווח עם אישור סעיף 46, ומגישים PDF עם תיאור, תקציב ותיק עבודות.",
       "tags": [
         "מענק",
         "פרויקט"
@@ -1429,7 +1429,7 @@
       "title": "מחוללים: בין אנלוגי לדיגיטלי",
       "org": "הגלריה החדשה, סדנאות האמנים טדי",
       "url": "https://www.erev-rav.com/archives/63237",
-      "deadline": null,
+      "deadline": "2027-01-07",
       "region": "il",
       "place": "ירושלים",
       "type": "exhibition",
@@ -1636,12 +1636,12 @@
       "title": "תערוכת פרס בנושא דו־קיום",
       "org": "מוזיאון וילפריד ישראל לאמנות המזרח, עם קרן דורות",
       "url": "https://www.erev-rav.com/archives/63345",
-      "deadline": null,
+      "deadline": "2027-01-17",
       "region": "il",
       "place": "קיבוץ הזורע",
       "type": "prize",
       "fee": "unknown",
-      "desc": "קול קורא לאמנים חזותיים בישראל להגיש עבודות לתערוכת פרס בנושא דו־קיום, שתוצג במוזיאון בנובמבר 2027.",
+      "desc": "קול קורא לאמנים חזותיים בישראל להגיש עבודות לתערוכת פרס בנושא דו־קיום, שתוצג במוזיאון בנובמבר 2027. הפרס 10,000 ש״ח ועוד תקציב הפקה של 20,000 ש״ח.",
       "tags": [
         "תערוכה קבוצתית",
         "פרס"
@@ -1708,12 +1708,12 @@
       "title": "קול קורא לתערוכות חדשות, גלריה בנימין",
       "org": "גלריה בנימין",
       "url": "https://www.erev-rav.com/archives/63379",
-      "deadline": null,
+      "deadline": "2026-12-19",
       "region": "il",
-      "place": "",
+      "place": "תל אביב",
       "type": "exhibition",
       "fee": "unknown",
-      "desc": "קול קורא לתערוכה קבוצתית חדשה שמשקפת אמנות עכשווית ישראלית ובינלאומית. התערוכה מתוכננת ל־2028–2029, עם אפשרות להקדים ל־2027.",
+      "desc": "קול קורא להצעות לתערוכות קבוצתיות של אמנות עכשווית ישראלית ובינלאומית, מיועד בעיקר לאוצרים. התערוכה מתוכננת ל־2028–2029, עם אפשרות להקדים ל־2027.",
       "tags": [
         "תערוכה קבוצתית"
       ],
@@ -1729,12 +1729,12 @@
       "title": "סטודיו 18, מחזור 2027",
       "org": "סטודיו 18 ומוזיאון פתח תקווה לאמנות",
       "url": "https://www.erev-rav.com/archives/63377",
-      "deadline": null,
+      "deadline": "2026-12-20",
       "region": "il",
       "place": "פתח תקווה",
       "type": "residency",
-      "fee": "unknown",
-      "desc": "תוכנית שהות שנתית לאמנים עצמאיים בסטודיו 18 בפתח תקווה, בשיתוף מוזיאון פתח תקווה לאמנות.",
+      "fee": "paid",
+      "desc": "תוכנית שהות שנתית לאמנים עצמאיים בפתח תקווה, מפברואר 2027 עד ינואר 2028, בשיתוף מוזיאון פתח תקווה לאמנות. כוללת סטודיו אישי או משותף, ליווי אוצרותי וגישה לחלל תצוגה.",
       "tags": [
         "סטודיו",
         "שהות אמן"
@@ -1744,7 +1744,8 @@
       ],
       "verified": false,
       "status": "open",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-04",
+      "feeNote": "1,000–1,200 ש״ח לחודש, מסובסד"
     },
     {
       "id": "mamidakis-art-prize-2027",
@@ -2036,6 +2037,409 @@
       "verified": false,
       "status": "open",
       "addedAt": "2026-12-13"
+    },
+    {
+      "id": "artport-annual-2027",
+      "title": "התוכנית השנתית של ארטפורט 2027–2028",
+      "org": "ארטפורט",
+      "url": "https://www.erev-rav.com/archives/63404",
+      "deadline": "2027-01-10",
+      "region": "il",
+      "place": "תל אביב",
+      "type": "residency",
+      "fee": "unknown",
+      "desc": "תוכנית שהות שנתית לאמנים ישראלים שפועלים באמנות חזותית לפחות חמש שנים, לא לסטודנטים. כוללת סטודיו, מענק חודשי, העשרה וליווי אוצרותי, מאוקטובר 2027 עד ספטמבר 2028.",
+      "tags": [
+        "סטודיו",
+        "מענק חודשי"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "mazkeret-batya-residency-2027",
+      "title": "שהות אמן במזכרת בתיה",
+      "org": "מוזיאון המושבה ע״ש ערן שמיר",
+      "url": "https://www.erev-rav.com/archives/63438",
+      "deadline": "2027-01-10",
+      "region": "il",
+      "place": "מזכרת בתיה",
+      "type": "residency",
+      "fee": "unknown",
+      "desc": "שהות של ארבעה חודשים בסטודיו עם ליווי אוצרותי, מלגה סמלית ותערוכת יחיד בסיום. מגישים תיק עבודות, הצעה לתערוכה ופירוט תערוכות קודמות.",
+      "tags": [
+        "שהות אמן",
+        "תערוכת יחיד"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "art-lane-periphery-2027",
+      "title": "תמיכה באמנות בפריפריה 2027, קרן בשביל האמנות",
+      "org": "קרן בשביל האמנות (Art Lane)",
+      "url": "https://igud-omanim.org/updates/art-lane-27/",
+      "deadline": "2026-12-31",
+      "region": "il",
+      "place": "",
+      "type": "grant",
+      "fee": "unknown",
+      "desc": "תמיכה בפרויקט חדש של אמן.ית ישראלי.ת שיוצג ב־2027 במוסד אמנות ללא כוונת רווח בפריפריה. צריך הזמנה רשמית מהמוסד, הסכום נקבע לפי הפרויקט ומשולם למוסד.",
+      "tags": [
+        "מענק",
+        "פריפריה"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "world-press-photo-2027",
+      "title": "World Press Photo Contest 2027",
+      "org": "World Press Photo Foundation",
+      "url": "https://www.worldpressphoto.org/contest/how-to-enter",
+      "deadline": "2027-01-13",
+      "region": "abroad",
+      "place": "הולנד",
+      "type": "prize",
+      "fee": "free",
+      "desc": "תחרות לצלמי עיתונות ותיעוד מקצועיים, צריך לצרף מסמך שמוכיח מעמד מקצועי. 1,000 אירו לכל זוכה, 10,000 אירו לתמונת השנה ותערוכה נודדת.",
+      "tags": [
+        "צילום תיעודי",
+        "ללא תשלום"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "luis-ferreira-alves-2026",
+      "title": "Luis Ferreira Alves Photography Award 2026",
+      "org": "Luis Ferreira Alves Photography Award, עם עיריית פורטו",
+      "url": "https://phmuseum.com/awards/luis-ferreira-alves-photography-award-2026-open-call",
+      "deadline": "2027-01-01",
+      "region": "abroad",
+      "place": "פורטו, פורטוגל",
+      "type": "prize",
+      "fee": "free",
+      "desc": "פרס לסדרת צילומי אדריכלות של 9–11 תמונות, פתוח לכל הלאומים. 10,000 אירו למקום הראשון ו־4,000 לשני, ותערוכה וקטלוג לעבודות שייבחרו.",
+      "tags": [
+        "צילום אדריכלות",
+        "ללא תשלום"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "earth-photo-2027",
+      "title": "Earth Photo 2027",
+      "org": "Royal Geographical Society",
+      "url": "https://www.rgs.org/earthphoto",
+      "deadline": "2027-02-03",
+      "region": "abroad",
+      "place": "לונדון, אנגליה",
+      "type": "exhibition",
+      "fee": "free",
+      "desc": "קול קורא בינלאומי לצילום, סדרות וסרטים קצרים על האדם, הטבע והאקלים. העבודות שייבחרו יוצגו ב־RGS בלונדון מיולי 2027 ואחר כך בסיבוב תערוכות בבריטניה.",
+      "tags": [
+        "סביבה",
+        "ללא תשלום"
+      ],
+      "topics": [
+        "photo",
+        "video"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "photoville-2027",
+      "title": "Photoville Festival 2027",
+      "org": "Photoville",
+      "url": "https://phmuseum.com/awards/photoville-festival-open-call-2027",
+      "deadline": "2026-12-22",
+      "region": "abroad",
+      "place": "ניו יורק, ארה״ב",
+      "type": "festival",
+      "fee": "free",
+      "desc": "הצעות לתערוכות צילום ולאירועים בפסטיבל הצילום של ניו יורק. לאמנים עצמאיים שייבחרו הפסטיבל מכסה עיצוב, הפקה והתקנה ומשלם שכר אמן צנוע.",
+      "tags": [
+        "פסטיבל צילום",
+        "שכר אמן"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "photopolis-cosmos-2027",
+      "title": "COSMOS, תערוכה קבוצתית בפסטיבל Photopolis",
+      "org": "Photopolis Festival",
+      "url": "https://pixcontests.com/cosmos-open-call-photopolis-festival",
+      "deadline": "2026-12-31",
+      "region": "abroad",
+      "place": "אגריניו, יוון",
+      "type": "exhibition",
+      "fee": "free",
+      "desc": "מגישים עד שלוש תמונות בנושא פתוח. העבודות שייבחרו יוצגו בתערוכה קבוצתית באגריניו באפריל 2027.",
+      "tags": [
+        "ללא תשלום"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "hk-photobook-dummy-2027",
+      "title": "Hong Kong Photobook Dummy Award 2027",
+      "org": "Hong Kong Photobook Festival",
+      "url": "https://www.photocontestcalendar.com/hong-kong-photobook-dummy-award-2027/",
+      "deadline": "2027-01-31",
+      "region": "abroad",
+      "place": "הונג קונג",
+      "type": "prize",
+      "fee": "free",
+      "desc": "תחרות לדמי של ספר צילום ולפוטוזינים, עד 20,000 דולר הונג קונגי למקום הראשון ותערוכה לפינליסטים. אין דמי הגשה, המשלוח להונג קונג על חשבון המגישים.",
+      "tags": [
+        "ספר צילום",
+        "ללא תשלום"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "der-greif-reborn-2027",
+      "title": "Reborn, הקרנה בחודש הצילום של בלגרד",
+      "org": "Der Greif ו־Belgrade Photo Month",
+      "url": "https://dergreif.org/open-call",
+      "deadline": "2027-02-10",
+      "region": "abroad",
+      "place": "בלגרד, סרביה",
+      "type": "festival",
+      "fee": "free",
+      "desc": "קול קורא לעבודות מבוססות עדשה ולנרטיבים חזותיים, שיוצגו בהקרנה המרכזית של הפסטיבל במאי 2027. אין דמי הגשה, מבקשים תרומה מרצון של 15 אירו.",
+      "tags": [
+        "הקרנה",
+        "צילום"
+      ],
+      "topics": [
+        "photo",
+        "video"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "belgrade-new-talents-2027",
+      "title": "Belgrade Photo Month New Talents 2027",
+      "org": "Belgrade Photo Month",
+      "url": "https://www.belgradephotomonth.org/en/open-calls/new-talents-2027/",
+      "deadline": "2027-02-14",
+      "region": "abroad",
+      "place": "בלגרד, סרביה",
+      "type": "exhibition",
+      "fee": "free",
+      "desc": "לצלמים שנולדו אחרי 1.1.2002, מכל מדינה: פרויקט אחד של 8–15 תמונות בנושא Reborn. ארבעה פרויקטים יוצגו בפסטיבל במאי 2027.",
+      "tags": [
+        "צלמים צעירים",
+        "ללא תשלום"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "istanbul-photo-awards-2027",
+      "title": "Istanbul Photo Awards 2027",
+      "org": "Anadolu Ajansı",
+      "url": "https://istanbulphotoawards.com/Page/Index?id=75",
+      "deadline": "2027-01-28",
+      "region": "abroad",
+      "place": "איסטנבול, טורקיה",
+      "type": "prize",
+      "fee": "free",
+      "desc": "תחרות צילום חדשותי ותיעודי לצלמים מקצועיים, לתמונות שצולמו ב־2026. פרסים של 1,000–6,000 דולר בקטגוריות תמונה בודדת וסיפור.",
+      "tags": [
+        "צילום תיעודי",
+        "ללא תשלום"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "siena-photo-awards-2027",
+      "title": "Siena International Photo Awards 2027",
+      "org": "Siena Awards",
+      "url": "https://www.sienawards.com/en/sipa",
+      "deadline": "2027-01-07",
+      "region": "abroad",
+      "place": "סיינה, איטליה",
+      "type": "prize",
+      "fee": "unknown",
+      "desc": "תחרות צילום בינלאומית לחובבים ולמקצוענים בעשר קטגוריות, כולל סטוריטלינג, רחוב וסרט תיעודי קצר. הזוכים מוצגים בתערוכה בסיינה.",
+      "tags": [
+        "תחרות צילום"
+      ],
+      "topics": [
+        "photo",
+        "video"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "upv-residency-2027",
+      "title": "רזידנסי UPV 2027: ביו־חומרים והנדסת רקמות",
+      "org": "Universitat Politècnica de València",
+      "url": "https://www.upv.es/entidades/acu/en/2026/12/09/call-for-applications-upv-artist-in-residence-program-2027-biomaterials-and-tissue-engineering/",
+      "deadline": "2027-01-14",
+      "region": "abroad",
+      "place": "ולנסיה, ספרד",
+      "type": "residency",
+      "fee": "free",
+      "desc": "רזידנסי אמנות ומדע עם מכון המחקר לביו־חומרים של האוניברסיטה. מענק של 3,000 אירו, עד 11,000 אירו להפקה, נסיעות ולינה, ותערוכת יחיד בסיום.",
+      "tags": [
+        "ממומן",
+        "אמנות ומדע"
+      ],
+      "topics": [
+        "any",
+        "newmedia"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "newberry-artist-residence-2027",
+      "title": "Newberry Library, מלגות אמן בית 2027–2028",
+      "org": "Newberry Library",
+      "url": "https://www.newberry.org/research/artists-in-residence/artists-in-residence-fellowship",
+      "deadline": "2027-01-03",
+      "region": "abroad",
+      "place": "שיקגו, ארה״ב",
+      "type": "residency",
+      "fee": "unknown",
+      "desc": "חודש עבודה עם אוספי הספרייה ומלגה של 3,000 דולר, לאמנים בכל תחום. הלינה והוויזה על חשבון האמנים.",
+      "tags": [
+        "מלגה",
+        "ארכיון"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "manifest-io-2027",
+      "title": "MANIFEST:IO 2027",
+      "org": "TimeLab ו־3AM:ENERGY",
+      "url": "https://tally.so/r/1WVBQM",
+      "deadline": "2027-01-15",
+      "region": "abroad",
+      "place": "לונדון וברלין",
+      "type": "exhibition",
+      "fee": "free",
+      "desc": "קול קורא לניו מדיה, אמנות אלקטרונית וסאונד מרחבי, לאירועים בלונדון באפריל ובברלין ביוני 2027. מקבלים חלל, תמיכה טכנית ותיעוד, בלי שכר אמן; ללא תשלום לאמנים עצמאיים ולסטודנטים.",
+      "tags": [
+        "סאונד",
+        "ניו מדיה"
+      ],
+      "topics": [
+        "sound",
+        "newmedia"
+      ],
+      "verified": true,
+      "status": "open",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "ortung-15-schwabach",
+      "title": "ortung 15, פרס האמנות של שוואבך",
+      "org": "עיריית שוואבך",
+      "url": "https://on-the-move.org/news/schwabach-ortung-15-competition-schwabach-art-prize-germany",
+      "deadline": "2027-01-11",
+      "region": "abroad",
+      "place": "שוואבך, גרמניה",
+      "type": "prize",
+      "fee": "free",
+      "desc": "תחרות לתערוכת אמנות במרחב העיר באוגוסט 2027, כולל מיצב ווידאו. 1,000 אירו הוצאות לכל אמן שייבחר, 6,000 אירו למקום הראשון ו־3,000 לשני.",
+      "tags": [
+        "מיצב",
+        "ללא תשלום"
+      ],
+      "topics": [
+        "video",
+        "painting",
+        "sculpture",
+        "newmedia",
+        "public"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "larnaca-biennale-2027",
+      "title": "הביאנלה של לרנקה 2027",
+      "org": "Larnaca Biennale",
+      "url": "https://biennalelarnaca.com/",
+      "deadline": "2027-03-31",
+      "region": "abroad",
+      "place": "לרנקה, קפריסין",
+      "type": "exhibition",
+      "fee": "paid",
+      "feeNote": "50 אירו להצעה",
+      "desc": "ביאנלה בינלאומית לאמנים מגיל 18 בכל מדיום, באוקטובר–נובמבר 2027, עם יותר מ־13 פרסים. המשלוח על חשבון האמנים.",
+      "tags": [
+        "ביאנלה"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": true,
+      "status": "open",
+      "addedAt": "2026-12-15"
     }
   ]
 }
