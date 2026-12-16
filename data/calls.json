@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T05:32:24Z",
+  "updatedAt": "2026-12-16T05:22:04Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -101,11 +101,12 @@
         "ממומן"
       ],
       "verified": false,
-      "status": "open",
+      "status": "recurring",
       "addedAt": "2026-11-01",
       "topics": [
         "any"
-      ]
+      ],
+      "lastDeadline": "15.12.26"
     },
     {
       "id": "dying-exhibit-2027",
@@ -768,8 +769,8 @@
         "מיצב"
       ],
       "verified": false,
-      "status": "open",
-      "lastDeadline": null,
+      "status": "recurring",
+      "lastDeadline": "15.12.26",
       "addedAt": "2026-11-09",
       "id": "emaf-2027",
       "title": "EMAF 2027, פסטיבל אמנות המדיה האירופי",
@@ -843,8 +844,8 @@
         "קולקטיבים"
       ],
       "verified": false,
-      "status": "open",
-      "lastDeadline": null,
+      "status": "recurring",
+      "lastDeadline": "15.12.26",
       "addedAt": "2026-11-09",
       "id": "andreas-zust-2027",
       "title": "רזידנסי Bibliothek Andreas Züst 2027",
@@ -1070,8 +1071,9 @@
         "photo"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-11-10"
+      "status": "recurring",
+      "addedAt": "2026-11-10",
+      "lastDeadline": "15.12.26"
     },
     {
       "id": "artis-residency-grants",
@@ -1136,8 +1138,9 @@
         "performance"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-11-12"
+      "status": "recurring",
+      "addedAt": "2026-11-12",
+      "lastDeadline": "15.12.26"
     },
     {
       "id": "mensch-maschine-2027",
@@ -1606,8 +1609,9 @@
         "photo"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-11-30"
+      "status": "recurring",
+      "addedAt": "2026-11-30",
+      "lastDeadline": "15.12.26"
     },
     {
       "id": "photography-foundation-awards-2026",
@@ -1673,8 +1677,9 @@
         "video"
       ],
       "verified": true,
-      "status": "open",
-      "addedAt": "2026-12-03"
+      "status": "recurring",
+      "addedAt": "2026-12-03",
+      "lastDeadline": "15.12.26"
     },
     {
       "id": "ren-air-2026",
@@ -1844,8 +1849,9 @@
         "any"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-12-06"
+      "status": "recurring",
+      "addedAt": "2026-12-06",
+      "lastDeadline": "15.12.26"
     },
     {
       "id": "ox-bow-summer-fellowship-2027",
@@ -2440,6 +2446,374 @@
       "verified": true,
       "status": "open",
       "addedAt": "2026-12-15"
+    },
+    {
+      "id": "aoyf-human-rights-photography-2027",
+      "title": "פרס AOYF לצילום וזכויות אדם 2027",
+      "org": "Act On Your Future Foundation, עם Centre de la photographie Genève",
+      "url": "https://site.picter.com/aoyf-prize-2027",
+      "deadline": "2026-12-20",
+      "region": "abroad",
+      "place": "ז׳נבה, שווייץ",
+      "type": "prize",
+      "fee": "free",
+      "desc": "פרס צילום בנושא Post-Truth, לאמנים מגיל 18 מכל מדינה, עם 8–25 תמונות או וידאו עד 10 דקות. הזוכה מקבל 10,000 פרנק שווייצרי וארבעה פיינליסטים 1,000 פרנק כל אחד; חמשת הפיינליסטים מציגים בתערוכה בז׳נבה עם תמיכה בהפקה ובנסיעה.",
+      "tags": [
+        "צילום",
+        "פרס כספי",
+        "ללא תשלום"
+      ],
+      "topics": [
+        "photo",
+        "video"
+      ],
+      "verified": true,
+      "status": "open",
+      "addedAt": "2026-12-16"
+    },
+    {
+      "id": "solitude-web-residencies-23",
+      "title": "Web Residencies 23: WHAT IF…?",
+      "org": "Akademie Schloss Solitude ו־C-LAB טאיפיי",
+      "url": "https://www.akademie-solitude.de/de/call-for-web-residencies-no-23-what-if/",
+      "deadline": "2027-01-15",
+      "region": "online",
+      "place": "",
+      "type": "residency",
+      "fee": "free",
+      "desc": "רזידנסי מקוון של שמונה שבועות, מסוף פברואר עד סוף אפריל 2027, לפרויקטים מבוססי רשת בנושא מדריכים לזמנים לא ודאיים. שמונה פרויקטים נבחרים ומקבלים מענק של 2,400 אירו כל אחד; פתוח לכל התחומים ובלי הגבלת גיל.",
+      "tags": [
+        "מענק",
+        "רזידנסי מקוון"
+      ],
+      "topics": [
+        "newmedia",
+        "any"
+      ],
+      "verified": true,
+      "status": "open",
+      "addedAt": "2026-12-16"
+    },
+    {
+      "id": "kernweine-surface-2027",
+      "title": "what does the surface hold, רזידנסי ותערוכת יחיד",
+      "org": "Galerie Kernweine",
+      "url": "https://www.bbk-sachsenanhalt.de/open-call-what-does-the-surface-hold/",
+      "deadline": "2027-01-10",
+      "region": "abroad",
+      "place": "שטוטגרט, גרמניה",
+      "type": "residency",
+      "fee": "unknown",
+      "desc": "רזידנסי של שבועיים בפברואר 2027 לאמן אחד שעובד בצילום, במדיה חזותית או במיצב. כולל פרס של 1,000 אירו, תקציב הפקה של 2,000 אירו, סטודיו, דירה ותערוכת יחיד בגלריה.",
+      "tags": [
+        "צילום",
+        "תערוכת יחיד",
+        "לינה"
+      ],
+      "topics": [
+        "photo",
+        "video",
+        "newmedia"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-16"
+    },
+    {
+      "id": "a4-residency-chengdu-2028",
+      "title": "A4 Residency, תוכנית 2027–2028",
+      "org": "A4 Residency Art Center",
+      "url": "https://www.a4artmuseum.com/en/a4-residencyartcenter/residing/latest-recruitment/",
+      "deadline": "2026-12-31",
+      "region": "abroad",
+      "place": "צ׳נגדו, סין",
+      "type": "residency",
+      "fee": "free",
+      "desc": "רזידנסי של שמונה שבועות לפחות לאמנים מכל התחומים, כולל וידאו וסאונד. המסלול הממומן כולל סטודיו ומגורים, טיסה הלוך ושוב במסגרת תקציב קבוע ומענק הפקה של 10,000 יואן; יש גם מסלול קצר במימון עצמי.",
+      "tags": [
+        "ממומן",
+        "לינה"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": true,
+      "status": "open",
+      "addedAt": "2026-12-16"
+    },
+    {
+      "id": "booooooom-photo-awards-2026",
+      "title": "Booooooom Photo Awards 2026",
+      "org": "Booooooom",
+      "url": "https://www.booooooom.com/2026/11/03/2026-booooooom-photo-awards-call-to-submit/",
+      "deadline": "2026-12-22",
+      "region": "online",
+      "place": "",
+      "type": "prize",
+      "fee": "paid",
+      "feeNote": "תמונה אחת בקטגוריה אחת חינם; 30$ לעד 10 תמונות בקטגוריה",
+      "desc": "תחרות צילום בינלאומית בחמש קטגוריות: פורטרט, טבע, רחוב, סטודנטים וסדרה, לעבודות מ־2025–2026. כל זוכה בקטגוריה מקבל 1,000$ וריאיון באתר, ו־16 משתתפים מקבלים ספר אישי בכריכה קשה.",
+      "tags": [
+        "צילום",
+        "פרס כספי"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": true,
+      "status": "open",
+      "addedAt": "2026-12-16"
+    },
+    {
+      "id": "belfast-photo-festival-2027",
+      "title": "Belfast Photo Festival 2027",
+      "org": "Belfast Photo Festival",
+      "url": "https://www.belfastphotofestival.com/open-submission-2027",
+      "deadline": "2027-02-05",
+      "region": "abroad",
+      "place": "בלפסט, צפון אירלנד",
+      "type": "festival",
+      "fee": "paid",
+      "feeNote": "26 ליש״ט",
+      "desc": "קול קורא בלי נושא קבוע לעבודות מבוססות עדשה ולספרי צילום, מכל העולם. 10–15 נבחרים מציגים בפסטיבל ביוני 2027 ומקבלים השתתפות בהוצאות הנסיעה, ויש פרס של 2,000 ליש״ט.",
+      "tags": [
+        "צילום",
+        "ספר צילום"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-16"
+    },
+    {
+      "id": "aperture-portfolio-prize-2027",
+      "title": "Aperture Portfolio Prize 2027",
+      "org": "Aperture",
+      "url": "https://site.picter.com/2027-aperture-portfolio-prize",
+      "deadline": "2027-01-06",
+      "region": "online",
+      "place": "",
+      "type": "prize",
+      "fee": "paid",
+      "feeNote": "ההגשה חינם, אבל נדרש מנוי מודפס למגזין Aperture",
+      "desc": "פרס לסדרות צילום עכשוויות שעוד לא נחשפו בבמות גדולות, עם 10 תמונות לפחות. הזוכה מקבל 5,000$ ופרסום במגזין, ארבעה נוספים מקבלים 1,000$, וכל החמישה מציגים בניו יורק באפריל 2027.",
+      "tags": [
+        "צילום",
+        "פרס כספי"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-16"
+    },
+    {
+      "id": "kranj-foto-fest-2027",
+      "title": "Kranj Foto Fest 2027",
+      "org": "Kranj Foto Fest",
+      "url": "https://phmuseum.com/awards/kranj-foto-fest-open-call-2027",
+      "deadline": "2027-01-10",
+      "region": "abroad",
+      "place": "קראן, סלובניה",
+      "type": "festival",
+      "fee": "unknown",
+      "desc": "קול קורא לתערוכות בפסטיבל צילום, עם עד 13 פרויקטים שיוצגו. הזוכה בפרס הראשון מקבל תערוכת יחיד, 1,000 אירו ועד 400 אירו לנסיעה.",
+      "tags": [
+        "צילום",
+        "תערוכה"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-16"
+    },
+    {
+      "id": "harmattan-togo-photo-2027",
+      "title": "Harmattan, פסטיבל הצילום של טוגו 2027",
+      "org": "Harmattan",
+      "url": "https://phmuseum.com/awards/harmattan-togo-photo-festival-open-call-2027",
+      "deadline": "2027-01-10",
+      "region": "abroad",
+      "place": "לומה, טוגו",
+      "type": "festival",
+      "fee": "unknown",
+      "desc": "קול קורא לצלמים מכל העולם להציג בפסטיבל הצילום בלומה, בדצמבר 2027 – ינואר 2028.",
+      "tags": [
+        "צילום"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-16"
+    },
+    {
+      "id": "i-love-photography-limitless-2027",
+      "title": "Premio I Love Photography 2027: LIMITLESS",
+      "org": "Premio I Love Photography",
+      "url": "https://www.ilovephotography.eu/open-call/",
+      "deadline": "2027-01-10",
+      "region": "abroad",
+      "place": "ורונה, איטליה",
+      "type": "prize",
+      "fee": "free",
+      "desc": "פרס לפרויקטים של 5–10 תמונות בנושא LIMITLESS, לבגירים מכל מדינה, עם מסלול לצילום ומסלול נפרד לתמונות AI. הזוכים ומבחר פיינליסטים מציגים בוורונה במרץ 2027, וההדפסה וההתקנה על חשבון המארגנים.",
+      "tags": [
+        "צילום",
+        "AI",
+        "ללא תשלום"
+      ],
+      "topics": [
+        "photo",
+        "newmedia"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-16"
+    },
+    {
+      "id": "fotodoc-2027",
+      "title": "FotoDoc 2027, תחרות צילום תיעודי",
+      "org": "FotoDoc Festival",
+      "url": "https://fotodoc.com.br/premio/",
+      "deadline": "2027-06-30",
+      "region": "abroad",
+      "place": "סאו פאולו, ברזיל",
+      "type": "prize",
+      "fee": "free",
+      "desc": "תחרות צילום תיעודי לתמונה בודדת, למסה מצולמת ולתיק עבודות. הזוכה מקבל טיסה ולינה לפסטיבל, ו־25 זוכים מציגים בנובמבר 2027; ההגשה חינם, אבל פרסום עבודות באתר אחרי 60 הראשונות עולה 29$.",
+      "tags": [
+        "צילום תיעודי",
+        "ללא תשלום"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-16"
+    },
+    {
+      "id": "video-mapping-awards-2027",
+      "title": "Video Mapping Awards 2027",
+      "org": "Rencontres Audiovisuelles",
+      "url": "https://videomappingfestival.com/video-mapping-festival-2027-appel-a-participation/",
+      "deadline": "2027-01-04",
+      "region": "abroad",
+      "place": "ליל, צרפת",
+      "type": "festival",
+      "fee": "unknown",
+      "desc": "תחרות לעבודות וידאו מאפינג שהופקו ב־2026, בהגשה של תיעוד מצולם. הנבחרות מוקרנות לקהל ולחבר שופטים בליל ב־10.4.27.",
+      "tags": [
+        "וידאו מאפינג"
+      ],
+      "topics": [
+        "video",
+        "newmedia"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-16"
+    },
+    {
+      "id": "bright-festival-florence-2027",
+      "title": "Bright Festival 2027, אמנות מדיה חדשה",
+      "org": "Bright Festival",
+      "url": "https://opencall.brightfestival.com/en/call/artists-2027",
+      "deadline": "2026-12-23",
+      "region": "abroad",
+      "place": "פירנצה, איטליה",
+      "type": "festival",
+      "fee": "free",
+      "desc": "קול קורא למיצבים דיגיטליים ואינטראקטיביים, אור, סאונד ו־VR, לפסטיבל ב־16–18.4.27. שלושת הפרויקטים הראשונים בדירוג מקבלים שכר אמן וחמשת הראשונים השתתפות בנסיעה ובלינה; חלק מההפקה על חשבון האמנים.",
+      "tags": [
+        "מיצב",
+        "אור",
+        "סאונד"
+      ],
+      "topics": [
+        "newmedia",
+        "sound",
+        "video",
+        "performance"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-16"
+    },
+    {
+      "id": "fenix-just-a-surface",
+      "title": "It’s just a surface, וידאו בחלון ראווה",
+      "org": "fenix stdio",
+      "url": "https://www.fenixstdio.com/opencall",
+      "deadline": "2026-12-31",
+      "region": "abroad",
+      "place": "אנטוורפן, בלגיה",
+      "type": "exhibition",
+      "fee": "free",
+      "desc": "קול קורא לווידאו ניסיוני או גרפי של כשתי דקות בלי סאונד, לאמנים מגיל 18. הנבחרים מוקרנים בחלון לרחוב בערב Borger Nocturne ב־29.1.27; אין תשלום לאמנים.",
+      "tags": [
+        "וידאו",
+        "ללא תשלום"
+      ],
+      "topics": [
+        "video"
+      ],
+      "verified": true,
+      "status": "open",
+      "addedAt": "2026-12-16"
+    },
+    {
+      "id": "videosoundarchive-season-18",
+      "title": "VIDEOSOUNDARCHIVE, עונה 18",
+      "org": "VIDEOSOUNDARCHIVE",
+      "url": "https://www.videosoundarchive.com/submit",
+      "deadline": "2026-12-31",
+      "region": "online",
+      "place": "",
+      "type": "exhibition",
+      "fee": "unknown",
+      "desc": "קול קורא לעבודות עד 10 דקות שמשלבות וידאו וסאונד מקוריים. מגישים קישורים במייל, ותשובות יישלחו ב־8.1.27.",
+      "tags": [
+        "וידאו",
+        "סאונד"
+      ],
+      "topics": [
+        "video",
+        "sound"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-16"
+    },
+    {
+      "id": "33-officina-creativa-spring-2027",
+      "title": "33 Officina Creativa, רזידנסי אביב 2027",
+      "org": "33 Officina Creativa",
+      "url": "https://33oc.submittable.com/submit",
+      "deadline": "2026-12-31",
+      "region": "abroad",
+      "place": "טופיה, איטליה",
+      "type": "residency",
+      "fee": "paid",
+      "feeNote": "25 אירו",
+      "desc": "רזידנסי של חודש בכפר ליד רומא לאמנים מקצועיים מכל מדינה, עם לינה, סטודיו ו־350 אירו. אוכל, נסיעה וחומרים על חשבון האמנים.",
+      "tags": [
+        "לינה",
+        "סטודיו"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-16"
     }
   ]
 }
