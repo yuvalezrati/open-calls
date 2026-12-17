@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:22:04Z",
+  "updatedAt": "2026-12-17T05:23:01Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -2814,6 +2814,467 @@
       "verified": false,
       "status": "open",
       "addedAt": "2026-12-16"
+    },
+    {
+      "id": "bw-athens-2027",
+      "title": "B&W Athens, תחרות צילום בשחור־לבן",
+      "org": "Blank Wall Gallery",
+      "url": "https://bw-athensphotography.com/contest/",
+      "deadline": "2027-01-14",
+      "region": "abroad",
+      "place": "אתונה, יוון",
+      "type": "exhibition",
+      "fee": "free",
+      "desc": "קול קורא לצילום בשחור־לבן לצלמים מכל העולם, עד 5 תמונות במייל. העבודות שנבחרות מוצגות בגלריה באתונה ובאתר שלה.",
+      "tags": [
+        "שחור־לבן"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "phodar-series-awards-2026",
+      "title": "PHODAR Series Awards: Traces Remain",
+      "org": "קרן PHODAR",
+      "url": "https://entry.phodar.net/",
+      "deadline": "2026-12-31",
+      "region": "abroad",
+      "place": "סופיה, בולגריה",
+      "type": "prize",
+      "fee": "free",
+      "desc": "תחרות לסדרות של 8 עד 20 תצלומים שצולמו מינואר 2025. פרס ראשון של 2,000 אירו, שני פרסים של 600 אירו, ותערוכה בסופיה שהקרן מדפיסה על חשבונה.",
+      "tags": [
+        "סדרות",
+        "פרס כספי"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "decagon-golden-hour",
+      "title": "The Golden Hour, קול קורא לצילום",
+      "org": "Decagon Gallery",
+      "url": "https://decagongallery.com/the-golden-hour-entry",
+      "deadline": "2027-01-31",
+      "region": "online",
+      "place": "",
+      "type": "exhibition",
+      "fee": "free",
+      "desc": "תערוכה מקוונת לצלמים מכל העולם מגיל 18, עד 4 תמונות. מוצגת מאמצע פברואר עד אמצע אפריל 2027, בלי פרסים כספיים.",
+      "tags": [
+        "תערוכה מקוונת"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": true,
+      "status": "open",
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "decagon-not-a-straight-line",
+      "title": "Not a Straight Line, תחרות צילום",
+      "org": "Decagon Gallery",
+      "url": "https://decagongallery.com/not-a-straight-line-entry",
+      "deadline": "2027-02-15",
+      "region": "online",
+      "place": "",
+      "type": "prize",
+      "fee": "paid",
+      "feeNote": "25$ עד 4 תמונות",
+      "desc": "תחרות צילום פתוחה לכל העולם מגיל 18, עם 1,000$ בפרסים, תערוכה מקוונת וקטלוג.",
+      "tags": [
+        "פרס כספי"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": true,
+      "status": "open",
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "loosenart-geographies-2027",
+      "title": "Geographies, פרסום ותערוכה",
+      "org": "LoosenArt",
+      "url": "https://pixcontests.com/geographies-loosenart-open-call",
+      "deadline": "2027-02-02",
+      "region": "online",
+      "place": "",
+      "type": "publication",
+      "fee": "free",
+      "desc": "קול קורא על מקומות, סביבות ותרבויות, עד 3 עבודות. הנבחרות מתפרסמות בגיליון של Issue Collective, וחלקן יוצגו בתערוכה באיטליה ב־2027. יש אתר שמציין מועד אחרון מוקדם יותר, 29.12.26, אז כדאי להקדים.",
+      "tags": [
+        "פרסום"
+      ],
+      "topics": [
+        "photo",
+        "video",
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "hyeres-fashion-photography-2027",
+      "title": "תחרות צילום האופנה, פסטיבל הייר 2027",
+      "org": "Villa Noailles",
+      "url": "https://concoursvillanoailles.wiin.io/en/applications/appels-a-candidatures-photographie-hyeres-41-duplicate-aa002f?programId=6acded4314baa253ec61bf1b",
+      "deadline": "2027-01-15",
+      "region": "abroad",
+      "place": "הייר, צרפת",
+      "type": "festival",
+      "fee": "paid",
+      "feeNote": "15 אירו",
+      "desc": "תחרות צילום אופנה לצלמים מגיל 18. עשרה פיינליסטים מציגים בתערוכה בווילה נואיי ומקבלים ליווי, ויש פרסים נוספים. הפיינליסטים שולחים תיק עבודות מודפס לצרפת על חשבונם.",
+      "tags": [
+        "אופנה"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "louvre-photo-2027",
+      "title": "Louvre/Photo, תצלומים של הלובר",
+      "org": "מוזיאון הלובר",
+      "url": "https://www.louvre.fr/en/louvre-photos-competition",
+      "deadline": "2027-02-25",
+      "region": "abroad",
+      "place": "פריז",
+      "type": "exhibition",
+      "fee": "free",
+      "desc": "מעלים לאינסטגרם תצלום של ארמון הלובר, הגנים או האוספים עם ‎#LouvrePhoto. התצלומים שנבחרים מוקרנים בתערוכה במוזיאון, בלי תשלום לצלמים.",
+      "tags": [
+        "אינסטגרם"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "se-center-open-theme-2027",
+      "title": "תערוכת צילום בנושא חופשי, SE Center for Photography",
+      "org": "SE Center for Photography",
+      "url": "https://opencalls.ai/opencalls/open-call-se-center-for-photography-open-theme-61a3be59-56f5-4133-a783-210e8d167a56",
+      "deadline": "2026-12-30",
+      "region": "abroad",
+      "place": "גרינוויל, ארה״ב",
+      "type": "exhibition",
+      "fee": "free",
+      "desc": "תערוכה שיפוטית לצלמים מכל מדינה, בכל נושא וטכניקה. הנבחרים מציגים בגלריה ובגלריה הווירטואלית מסוף ינואר 2027.",
+      "tags": [],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "vision-unveiled-2027",
+      "title": "Vision Unveiled, תחרות צילום",
+      "org": "Project Prakash Foundation",
+      "url": "https://pixcontests.com/vision-unveiled-photo-contest",
+      "deadline": "2027-02-15",
+      "region": "online",
+      "place": "",
+      "type": "prize",
+      "fee": "free",
+      "desc": "תחרות צילום בנושא ראייה, עם מסלול בינלאומי ומסלול להודו. סך הפרסים 1,000$.",
+      "tags": [
+        "פרס כספי"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "koinono-tinos-2027",
+      "title": "ΚΟΙΝΩΝΩ: רזידנסי בשובכי היונים של טינוס",
+      "org": "ΚΟΙΝΩΝΩ",
+      "url": "https://www.on-the-move.org/news/koinono-residency-responding-traditional-dovecotes-greece",
+      "deadline": "2026-12-30",
+      "region": "abroad",
+      "place": "טינוס, יוון",
+      "type": "residency",
+      "fee": "free",
+      "desc": "רזידנסי של 20 יום באוקטובר 2027 לעבודות שמגיבות לשובכי יונים מסורתיים, פתוח לכל מדינה. כולל לינה, אוכל, נסיעה אל האי וממנו והסעות מקומיות.",
+      "tags": [
+        "ממומן",
+        "תלוי מקום"
+      ],
+      "topics": [
+        "any",
+        "public"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "fluxusmuseum-video-prize-2027",
+      "title": "פרס FluxusMuseum לווידאו ניסיוני 2027",
+      "org": "FluxusMuseum",
+      "url": "https://www.artrabbit.com/artist-opportunities/2027/january/fluxusmuseum-prize-for-experimental-video-2027",
+      "deadline": "2027-01-21",
+      "region": "abroad",
+      "place": "פארוס, יוון",
+      "type": "prize",
+      "fee": "unknown",
+      "desc": "עד 13 אמנים מקבלים 1,500 אירו כל אחד ומציגים במוזיאון מיוני עד ספטמבר 2027, ועוד פרס שופטים של 5,000 אירו. המועד האחרון לא ודאי: יש אתרים שמציינים 31.1.27.",
+      "tags": [
+        "וידאו",
+        "פרס כספי"
+      ],
+      "topics": [
+        "video"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "rijksakademie-2028",
+      "title": "Rijksakademie, רזידנסי 2028",
+      "org": "Rijksakademie van beeldende kunsten",
+      "url": "https://rijksakademie.nl/en/residency-apply/apply",
+      "deadline": "2027-02-01",
+      "region": "abroad",
+      "place": "אמסטרדם",
+      "type": "residency",
+      "fee": "paid",
+      "feeNote": "60 אירו",
+      "desc": "רזידנסי של שנה עד שנתיים עם סטודיו, מלגה, תקציב עבודה וסדנאות. מיועד לאמנים עם 2–3 שנות עבודה עצמאית לפחות. ההגשה נפתחת ב־1.1.27.",
+      "tags": [
+        "מלגה",
+        "סטודיו"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "de-ateliers-2027",
+      "title": "De Ateliers, תוכנית סטודיו 2027–2029",
+      "org": "De Ateliers",
+      "url": "https://de-ateliers.nl/en/apply",
+      "deadline": "2027-01-13",
+      "region": "abroad",
+      "place": "אמסטרדם",
+      "type": "residency",
+      "fee": "paid",
+      "feeNote": "65 אירו",
+      "desc": "תוכנית של שנתיים מספטמבר 2027 לאמנים חזותיים בתחילת הדרך, מכל מדינה. כוללת סטודיו פרטי, מלגה שנתית, תקציב עבודה וליווי שבועי.",
+      "tags": [
+        "מלגה",
+        "סטודיו"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "stereolux-digital-ecology-2027",
+      "title": "רזידנסי טכנולוגיה דיגיטלית ואקולוגיה, Stereolux",
+      "org": "Stereolux",
+      "url": "https://stereolux.org/magazine/appel-candidatures",
+      "deadline": "2027-01-08",
+      "region": "abroad",
+      "place": "נאנט, צרפת",
+      "type": "residency",
+      "fee": "unknown",
+      "desc": "רזידנסי ביוני 2027 על טכנולוגיות דיגיטליות ואקולוגיה. 7,000 אירו לשכר ולהפקה, לינה וסטודיו של 100 מ״ר.",
+      "tags": [
+        "מלגה",
+        "לינה"
+      ],
+      "topics": [
+        "newmedia",
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "doetlingen-gartenkultour-2027",
+      "title": "רזידנסי נוף בדטלינגן 2027",
+      "org": "Dötlinger GartenKultour",
+      "url": "https://www.doetlinger-gartenkultour.de/bewerbung/2027-artist-in-residence-aussschreibung/",
+      "deadline": "2027-01-31",
+      "region": "abroad",
+      "place": "דטלינגן, גרמניה",
+      "type": "residency",
+      "fee": "unknown",
+      "desc": "חמישה שבועות במאי–יולי 2027 לאמנים מקצועיים שעוסקים בנוף, עם לינה ו־2,000 אירו לחומרים, אוכל ונסיעה. יוצרים במקום עבודת נוף אחת. מגישים בגרמנית בלבד.",
+      "tags": [
+        "נוף",
+        "לינה"
+      ],
+      "topics": [
+        "any",
+        "public"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "barna-von-sartory-2027",
+      "title": "רזידנסי קרן ברנה פון שרטורי, Kunsthof Grimme",
+      "org": "Stiftung Barna von Sartory",
+      "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/ausschreibung_27.pdf",
+      "deadline": "2027-02-01",
+      "region": "abroad",
+      "place": "ברנדנבורג, גרמניה",
+      "type": "residency",
+      "fee": "unknown",
+      "desc": "רזידנסי של חודש, 15.4–15.5.27, לכל תחומי האמנות החזותית. 1,500 אירו וסטודיו, עם אפשרות לתערוכה בקיץ.",
+      "tags": [
+        "מלגה",
+        "סטודיו"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "witt-residency-michigan-2027",
+      "title": "Roman J. Witt Residency, אוניברסיטת מישיגן",
+      "org": "Stamps School of Art & Design ו־UMMA",
+      "url": "https://stamps.umich.edu/about/visiting/witt-residency-application",
+      "deadline": "2027-01-25",
+      "region": "abroad",
+      "place": "אן ארבור, ארה״ב",
+      "type": "residency",
+      "fee": "paid",
+      "feeNote": "15$",
+      "desc": "רזידנסי של עד 12 שבועות לאמנים ומעצבים מבוססים: 20,000$, עד 5,000$ לחומרים, לינה, סטודיו ותערוכה במוזיאון האוניברסיטה ב־2028.",
+      "tags": [
+        "מלגה",
+        "לינה"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "medienfrische-2027",
+      "title": "medienfrische 2027: Soil for All",
+      "org": "medienfrische",
+      "url": "https://www.medienfrische.com/en/open-call/",
+      "deadline": "2027-02-21",
+      "region": "abroad",
+      "place": "טירול, אוסטריה",
+      "type": "residency",
+      "fee": "free",
+      "desc": "רזידנסי ופסטיבל בעמק אלפיני, פתוח לכל מדינה מגיל 18. כולל לינה, אוכל, מקום עבודה, ליווי והצגה, והחזר נסיעות עד 100 אירו.",
+      "tags": [
+        "לינה"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "saari-residence-2028",
+      "title": "Saari Residence 2028",
+      "org": "קרן Kone",
+      "url": "https://koneensaatio.fi/en/saari-residence/residency-applicants/",
+      "deadline": "2027-03-31",
+      "region": "abroad",
+      "place": "פינלנד",
+      "type": "residency",
+      "fee": "unknown",
+      "desc": "רזידנסי של חודשיים לאמנים, צמדים וקבוצות, עם מלגה חודשית, לינה, מקום עבודה ותמיכה בנסיעה למי שמגיע מחוץ לפינלנד.",
+      "tags": [
+        "מלגה",
+        "לינה"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "schloss-wiepersdorf-2028",
+      "title": "מלגת Schloss Wiepersdorf 2028",
+      "org": "Schloss Wiepersdorf",
+      "url": "https://www.schloss-wiepersdorf.de/en/individual-and-collaborative-fellowships.html",
+      "deadline": "2027-04-15",
+      "region": "abroad",
+      "place": "ברנדנבורג, גרמניה",
+      "type": "residency",
+      "fee": "unknown",
+      "desc": "שלושה חודשים בטירה ליד ברלין: 1,200 אירו בחודש, 480 אירו לחומרים, לינה, ארוחות ונסיעה. לדוברי אנגלית או גרמנית, לא לסטודנטים. ההגשה נפתחת ב־15.2.27.",
+      "tags": [
+        "ממומן",
+        "מלגה"
+      ],
+      "topics": [
+        "any",
+        "text"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "rosenbach-peace-among-us",
+      "title": "שלום בינינו, תערוכה וירטואלית",
+      "org": "Rosenbach Contemporary",
+      "url": "https://rosenbachgallery.com/submissions/",
+      "deadline": "2027-01-07",
+      "region": "online",
+      "place": "",
+      "type": "exhibition",
+      "fee": "unknown",
+      "desc": "תערוכה וירטואלית לאמנים ואוצרים מכל העולם, עד 5 עבודות חדשות או קיימות בכל מדיום. ההגשה מרחוק.",
+      "tags": [
+        "תערוכה מקוונת"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-17"
     }
   ]
 }
