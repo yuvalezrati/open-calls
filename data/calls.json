@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:23:01Z",
+  "updatedAt": "2026-12-18T05:20:25Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -3275,6 +3275,29 @@
       "verified": false,
       "status": "open",
       "addedAt": "2026-12-17"
+    },
+    {
+      "id": "revelat-2027-timeless",
+      "title": "Revela't 2027: Timeless, קול קורא לתערוכה",
+      "org": "Revela't, פסטיבל הצילום האנלוגי",
+      "url": "https://www.festivalfinder.eu/festivals/revelat-2027-open-call-to-exhibit-timeless",
+      "deadline": "2026-12-20",
+      "region": "abroad",
+      "place": "וילאסר דה דאלט, ספרד",
+      "type": "exhibition",
+      "fee": "paid",
+      "feeNote": "22 יורו",
+      "desc": "קול קורא לפרויקטים של צילום אנלוגי (פילם, תהליכים היסטוריים ואלטרנטיביים או עבודה היברידית) בנושא Timeless. שלושה פרויקטים זוכים מוצגים בפסטיבל ומקבלים 1,000 או 500 יורו להפקה, וגם מענק נסיעה ושני לילות מלון.",
+      "tags": [
+        "צילום אנלוגי",
+        "פרס כספי"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-18"
     }
   ]
 }
