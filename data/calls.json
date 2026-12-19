@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:20:25Z",
+  "updatedAt": "2026-12-19T05:19:18Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -1189,8 +1189,9 @@
         "social"
       ],
       "verified": true,
-      "status": "open",
-      "addedAt": "2026-11-13"
+      "status": "recurring",
+      "addedAt": "2026-11-13",
+      "lastDeadline": "18.12.26"
     },
     {
       "id": "sado-island-galaxy-2027",
@@ -3298,6 +3299,57 @@
       "verified": false,
       "status": "open",
       "addedAt": "2026-12-18"
+    },
+    {
+      "id": "transforming-trash-air-2027",
+      "title": "Transforming Trash, רזידנסי אמנים 2027",
+      "org": "Transforming Trash",
+      "url": "https://www.transformingtrash.org/residency",
+      "deadline": "2026-12-31",
+      "region": "abroad",
+      "place": "רוצ׳סטר, מינסוטה, ארה״ב",
+      "type": "residency",
+      "fee": "free",
+      "desc": "רזידנסי של ארבעה שבועות לאמנים מכל העולם (גיל 21+) שעובדים עם חומרים ממוחזרים או תעשייתיים. כולל מלגה של 2,500 דולר, עד 500 דולר לחומרים, מגורים, סטודיו ותערוכה.",
+      "tags": [
+        "מלגה",
+        "מגורים",
+        "חומרים ממוחזרים"
+      ],
+      "topics": [
+        "sculpture",
+        "photo",
+        "video",
+        "newmedia",
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-19"
+    },
+    {
+      "id": "rawground-2027-28-shorts",
+      "title": "RawGround 2027/28, קול קורא לסרטים קצרים",
+      "org": "RAW Moves",
+      "url": "https://rawground.sg/open-call-27-28",
+      "deadline": "2026-12-31",
+      "region": "abroad",
+      "place": "סינגפור",
+      "type": "other",
+      "fee": "free",
+      "desc": "קול קורא לאמנים מקומיים ובינלאומיים ליצירת שני סרטים קצרים שעוסקים בתנועה, במשך 12 שבועות עם ליווי דרמטורגי. כולל שכר אמן, והסרטים יוצגו בבכורה בסינגפור בינואר 2028.",
+      "tags": [
+        "שכר אמן",
+        "וידאו",
+        "תנועה"
+      ],
+      "topics": [
+        "video",
+        "performance"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-19"
     }
   ]
 }
