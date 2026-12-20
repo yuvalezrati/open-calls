@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:19:18Z",
+  "updatedAt": "2026-12-20T05:19:37Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -3040,7 +3040,7 @@
       "region": "abroad",
       "place": "פארוס, יוון",
       "type": "prize",
-      "fee": "unknown",
+      "fee": "free",
       "desc": "עד 13 אמנים מקבלים 1,500 אירו כל אחד ומציגים במוזיאון מיוני עד ספטמבר 2027, ועוד פרס שופטים של 5,000 אירו. המועד האחרון לא ודאי: יש אתרים שמציינים 31.1.27.",
       "tags": [
         "וידאו",
@@ -3350,6 +3350,52 @@
       "verified": false,
       "status": "open",
       "addedAt": "2026-12-19"
+    },
+    {
+      "id": "bia-issue-04-for-the-record",
+      "title": "BIA Issue 04: For The Record",
+      "org": "BIA",
+      "url": "https://www.biacreatives.com/bia-issue-04/",
+      "deadline": "2027-01-29",
+      "region": "online",
+      "place": "",
+      "type": "publication",
+      "fee": "free",
+      "feeNote": "",
+      "desc": "קול קורא בלי דמי הגשה לצילום ועבודות מבוססות דימוי, לגיליון 4 של מגזין BIA. 12 אמנים ייבחרו לפרסום בדפוס ובדיגיטל.",
+      "tags": [
+        "מגזין",
+        "בינלאומי"
+      ],
+      "topics": [
+        "photo",
+        "newmedia"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "instants-video-40-2027",
+      "title": "פסטיבל Les Instants Vidéo ה־40, קול קורא",
+      "org": "Les Instants Vidéo",
+      "url": "https://cloud.expcinema.org/site/en/event-category/calls-entries",
+      "deadline": "2027-02-15",
+      "region": "abroad",
+      "place": "פריז, צרפת",
+      "type": "festival",
+      "fee": "free",
+      "feeNote": "",
+      "desc": "קול קורא בלי דמי הגשה לאמנות וידאו לקראת המהדורה ה־40 של הפסטיבל. עבודות שנבחרות מוקרנות או מוצגות בפסטיבל.",
+      "tags": [
+        "וידאו ארט"
+      ],
+      "topics": [
+        "video"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-20"
     }
   ]
 }
