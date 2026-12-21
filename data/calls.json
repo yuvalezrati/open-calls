@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:19:37Z",
+  "updatedAt": "2026-12-21T05:29:12Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -1749,9 +1749,10 @@
         "any"
       ],
       "verified": false,
-      "status": "open",
+      "status": "recurring",
       "addedAt": "2026-12-04",
-      "feeNote": "1,000–1,200 ש״ח לחודש, מסובסד"
+      "feeNote": "1,000–1,200 ש״ח לחודש, מסובסד",
+      "lastDeadline": "20.12.26"
     },
     {
       "id": "mamidakis-art-prize-2027",
@@ -2049,7 +2050,7 @@
       "id": "artport-annual-2027",
       "title": "התוכנית השנתית של ארטפורט 2027–2028",
       "org": "ארטפורט",
-      "url": "https://www.erev-rav.com/archives/63404",
+      "url": "https://www.artport.art/news/open-call-27/",
       "deadline": "2027-01-10",
       "region": "il",
       "place": "תל אביב",
@@ -2063,7 +2064,7 @@
       "topics": [
         "any"
       ],
-      "verified": false,
+      "verified": true,
       "status": "open",
       "addedAt": "2026-12-15"
     },
@@ -2469,8 +2470,9 @@
         "video"
       ],
       "verified": true,
-      "status": "open",
-      "addedAt": "2026-12-16"
+      "status": "recurring",
+      "addedAt": "2026-12-16",
+      "lastDeadline": "20.12.26"
     },
     {
       "id": "solitude-web-residencies-23",
@@ -3297,8 +3299,9 @@
         "photo"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-12-18"
+      "status": "recurring",
+      "addedAt": "2026-12-18",
+      "lastDeadline": "20.12.26"
     },
     {
       "id": "transforming-trash-air-2027",
@@ -3396,6 +3399,471 @@
       "verified": false,
       "status": "open",
       "addedAt": "2026-12-20"
+    },
+    {
+      "id": "black-box-next-generation-graduates",
+      "title": "הדור הבא של העכשיו: תוכנית לבוגרי לימודי אמנות",
+      "org": "Black Box ירושלים",
+      "url": "https://www.instagram.com/p/DhBI2jcinTd/",
+      "deadline": "2026-12-31",
+      "region": "il",
+      "place": "ירושלים",
+      "type": "other",
+      "fee": "free",
+      "feeNote": "",
+      "desc": "תוכנית ליווי בלי תשלום לבוגרי לימודי אמנות מהשנים 2023–2026. נותנת כלים לעבודה כאמנים עצמאיים והיכרות עם שדה האמנות.",
+      "tags": [
+        "בוגרים",
+        "ליווי מקצועי"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "nart-research-fellowship-2027",
+      "title": "מלגת מחקר אמנותי, Narva Art Residency 2027",
+      "org": "Narva Art Residency ואוניברסיטת טאלין",
+      "url": "https://www.nart.ee/en/open-call-tallinn-university-artistic-research-fellowship-at-nart/",
+      "deadline": "2026-12-28",
+      "region": "abroad",
+      "place": "נרווה, אסטוניה",
+      "type": "residency",
+      "fee": "free",
+      "feeNote": "",
+      "desc": "רזידנסי מחקר של חודשיים, מאי–יוני 2027, לאמנים מכל העולם. כולל 1,500 יורו מלגה, עד 1,000 יורו להפקה, עד 500 יורו לנסיעה, לינה וחלל עבודה.",
+      "tags": [
+        "מלגה",
+        "מחקר אמנותי"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "george-town-festival-2027",
+      "title": "George Town Festival 2027",
+      "org": "George Town Festival",
+      "url": "https://www.on-the-move.org/news/george-town-festival-2027-international-open-call-malaysia",
+      "deadline": "2026-12-31",
+      "region": "abroad",
+      "place": "פנאנג, מלזיה",
+      "type": "festival",
+      "fee": "free",
+      "feeNote": "",
+      "desc": "קול קורא בינלאומי להצעות באמנות חזותית, מיצג, סרט ומוזיקה בנושא דו־קיום, לפסטיבל באוגוסט 2027. הפסטיבל מכסה טיסות, לינה, אוכל ולוגיסטיקה.",
+      "tags": [
+        "פסטיבל",
+        "מימון נסיעה"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "dows-black-white-2027",
+      "title": "Dow’s Black and White Photography Competition 2027",
+      "org": "Dow’s Port",
+      "url": "https://photography.dows-port.com/",
+      "deadline": "2027-01-02",
+      "region": "abroad",
+      "place": "פורטו, פורטוגל",
+      "type": "prize",
+      "fee": "free",
+      "feeNote": "",
+      "desc": "תחרות צילום בשחור־לבן בלי דמי הגשה, פתוחה לכולם מגיל 18. 15 העבודות הנבחרות מוצגות בגלריה בפורטו בפברואר 2027, והזוכה במקום הראשון מקבל אירוח צילום בעמק הדואורו.",
+      "tags": [
+        "שחור־לבן",
+        "תערוכה"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "nawat-fes-2027",
+      "title": "Nawat Fes, רזידנסי 2027–2028",
+      "org": "Nawat Fes, ALC Fes",
+      "url": "https://website-d8866256.alcfes.org/applications.html",
+      "deadline": "2027-01-07",
+      "region": "abroad",
+      "place": "פאס, מרוקו",
+      "type": "residency",
+      "fee": "paid",
+      "feeNote": "250 דירהם, אפשר לבקש פטור",
+      "desc": "רזידנסי בעיר העתיקה של פאס, בין אוקטובר 2027 ליולי 2028, לאמנים חזותיים, מיצג, כותבים ומוזיקאים. כולל לינה ומלגה; כדאי לבדוק באתר את הסכום ואת תנאי הזכאות.",
+      "tags": [
+        "מלגה",
+        "לינה"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "rcc-sound-studio-2027",
+      "title": "רזידנסי באולפן הסאונד, Letterkenny 2027",
+      "org": "Regional Cultural Centre",
+      "url": "https://regionalculturalcentre.com/open-call-rcc-sound-studio-residencies-2027/",
+      "deadline": "2027-01-10",
+      "region": "abroad",
+      "place": "לטרקני, אירלנד",
+      "type": "residency",
+      "fee": "free",
+      "feeNote": "",
+      "desc": "רזידנסי באולפן סאונד לאמני סאונד מכל מקום. כולל שכר אמן של 500–1,000 יורו וגישה לאולפן, בלי לינה ונסיעות.",
+      "tags": [
+        "אולפן",
+        "שכר אמן"
+      ],
+      "topics": [
+        "sound"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "ucross-fall-2027",
+      "title": "Ucross, רזידנסי סתיו 2027",
+      "org": "Ucross Foundation",
+      "url": "https://ucrossfoundation.submittable.com/submit",
+      "deadline": "2027-01-15",
+      "region": "abroad",
+      "place": "ויומינג, ארה״ב",
+      "type": "residency",
+      "fee": "paid",
+      "feeNote": "40 דולר",
+      "desc": "רזידנסי של עד שישה שבועות בחווה בוויומינג, לאמנים מכל העולם ובכל התחומים, כולל צילום ווידאו. כולל לינה, ארוחות, סטודיו פרטי ו־1,500 דולר לנסיעה.",
+      "tags": [
+        "לינה",
+        "מימון נסיעה"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "murmures-fontevraud-2027",
+      "title": "Murmures 2027, מיצב סאונד במנזר פונטברו",
+      "org": "Abbaye royale de Fontevraud ו־Trempo",
+      "url": "https://www.fontevraud.fr/residence/appel-a-projet-murmures/",
+      "deadline": "2027-01-22",
+      "region": "abroad",
+      "place": "פונטברו, צרפת",
+      "type": "residency",
+      "fee": "free",
+      "feeNote": "",
+      "desc": "קול קורא (בצרפתית) ליצירת מיצב סאונד במנזר פונטברו, ליחידים, צמדים או קולקטיבים. כולל 3,000 יורו מענק יצירה, תקציב טכני של 2,000 יורו, אש״ל, נסיעות, חדר וסטודיו.",
+      "tags": [
+        "מיצב סאונד",
+        "מענק יצירה"
+      ],
+      "topics": [
+        "sound"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "jester-development-2027-28",
+      "title": "Jester, רזידנסי פיתוח 2027–2028",
+      "org": "Jester",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfeZHYQKt-LCQeg_gj1U7wSOAEmkwp3a2adN7BEKcy4_fVY7g/viewform",
+      "deadline": "2027-01-24",
+      "region": "abroad",
+      "place": "גנק, בלגיה",
+      "type": "residency",
+      "fee": "paid",
+      "feeNote": "15 יורו",
+      "desc": "רזידנסי לאמנים חזותיים עם תואר ראשון ואנגלית טובה. כולל שכר של 3,000 יורו ליחיד או 5,000 לצמד, תקציב של 5,000 יורו, סטודיו ודיור.",
+      "tags": [
+        "שכר אמן",
+        "דיור"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "artificio-air-2027",
+      "title": "Artificio a.i.r., רזידנסי בינה מלאכותית",
+      "org": "Opificio Innova",
+      "url": "https://artificio.opificioinnova.it/air/en.html",
+      "deadline": "2027-01-30",
+      "region": "abroad",
+      "place": "קליארי, סרדיניה",
+      "type": "residency",
+      "fee": "free",
+      "feeNote": "",
+      "desc": "רזידנסי של ארבעה שבועות לאמנים מגיל 18 מכל מדינה, ליצירה שבינה מלאכותית ממלאת בה תפקיד מרכזי. כולל 2,400 יורו ברוטו, עד 2,000 יורו להפקה, נסיעות ולינה.",
+      "tags": [
+        "בינה מלאכותית",
+        "מימון מלא"
+      ],
+      "topics": [
+        "newmedia"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "uottawa-science-air-2027",
+      "title": "אמן בית בפקולטה למדעים, אוניברסיטת אוטווה 2027–2028",
+      "org": "University of Ottawa",
+      "url": "https://www.uottawa.ca/faculty-science/entrepreneurship-innovation/artist-residence-program/call-artists",
+      "deadline": "2027-01-31",
+      "region": "abroad",
+      "place": "אוטווה, קנדה",
+      "type": "residency",
+      "fee": "free",
+      "feeNote": "",
+      "desc": "רזידנסי של 2–8 שבועות לאמנים חזותיים מכל מדינה, בשיתוף חוקר או חוקרת מהפקולטה שצריך לגייס מראש. כולל 5,000 דולר קנדי, תשלום על תערוכה ועד 4,000 דולר לנסיעה ולינה; נדרש היתר עבודה בקנדה.",
+      "tags": [
+        "אמנות ומדע",
+        "מלגה"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": true,
+      "status": "open",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "rifs-planetary-transitions-2027",
+      "title": "Planetary Transitions 2027, רזידנסי בפוטסדאם",
+      "org": "RIFS Potsdam",
+      "url": "https://www.rifs-potsdam.de/en/node/12558",
+      "deadline": "2027-02-07",
+      "region": "abroad",
+      "place": "פוטסדאם, גרמניה",
+      "type": "residency",
+      "fee": "free",
+      "feeNote": "",
+      "desc": "רזידנסי של 4–6 חודשים במכון מחקר לקיימות, לאמנים מכל תחום ומכל מדינה. כולל 2,500 יורו לחודש, מענק נסיעה ועד 5,000 יורו לדיור.",
+      "tags": [
+        "אקולוגיה",
+        "מלגה חודשית"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "albee-barn-summer-fall-2027",
+      "title": "The Barn, רזידנסי קיץ–סתיו 2027",
+      "org": "Edward F. Albee Foundation",
+      "url": "https://apply.albeefoundation.org/",
+      "deadline": "2027-02-08",
+      "region": "abroad",
+      "place": "מונטוק, ניו יורק",
+      "type": "residency",
+      "fee": "free",
+      "feeNote": "",
+      "desc": "רזידנסי של חודש לאמנים חזותיים ולכותבים מכל מדינה, כולל חדר וסטודיו. משתתפים מחו״ל מקבלים החזר הוצאות עד 2,500 דולר; ההגשה נפתחת ב־11 בינואר.",
+      "tags": [
+        "סטודיו",
+        "לינה"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "spaces-echo-2027",
+      "title": "ECHO, רזידנסי בגלריה SPACES",
+      "org": "SPACES",
+      "url": "https://www.spacescle.org/for-artists/echo-artist-residency-program",
+      "deadline": "2027-02-10",
+      "region": "abroad",
+      "place": "קליבלנד, ארה״ב",
+      "type": "residency",
+      "fee": "free",
+      "feeNote": "",
+      "desc": "רזידנסי של 4–6 שבועות ליצירת עבודה ניסיונית תלוית מקום, ואחריו תערוכה של כשישה שבועות. כולל שכר אמן, תקציב הפקה ולינה בגלריה; כדאי לוודא מול הגלריה את התנאים לאמנים מחו״ל.",
+      "tags": [
+        "מיצב",
+        "תערוכה"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "gjon-mili-residency-2027",
+      "title": "רזידנסי פסטיבל הווידאו ארט Gjon Mili",
+      "org": "Gjon Mili International Video Art Festival",
+      "url": "https://gjonmili-ivaf.com/residency/",
+      "deadline": "2027-02-10",
+      "region": "abroad",
+      "place": "דרמי, אלבניה",
+      "type": "residency",
+      "fee": "paid",
+      "feeNote": "25 דולר",
+      "desc": "רזידנסי של 25 יום לאמני וידאו, סאונד ודימוי נע מכל מדינה, ליחידים בלבד. כולל 1,000 יורו שכר, 40 יורו ליום, לינה, חומרים והשתתפות בנסיעה.",
+      "tags": [
+        "וידאו ארט",
+        "שכר אמן"
+      ],
+      "topics": [
+        "video",
+        "sound"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "delete-tv-2027",
+      "title": "DELETE TV 2027, וידאו ארט וסרטים ניסיוניים",
+      "org": "DELETE TV",
+      "url": "https://delete-tv.com/open-call-2027",
+      "deadline": "2027-02-17",
+      "region": "online",
+      "place": "",
+      "type": "festival",
+      "fee": "paid",
+      "feeNote": "20 דולר עד 31.12, אחר כך 35 דולר",
+      "desc": "קול קורא לווידאו ארט, סרטים ניסיוניים קצרים וסרטי AI עד 10 דקות, לאמנים מכל מדינה. העבודות הנבחרות משודרות בטלוויזיה האוסטרית OKTO ובשידור חי ברשת.",
+      "tags": [
+        "וידאו ארט",
+        "שידור"
+      ],
+      "topics": [
+        "video",
+        "newmedia"
+      ],
+      "verified": true,
+      "status": "open",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "oldenburg-media-art-grants-2027",
+      "title": "מענקי אמנות מדיה, אולדנבורג 2027",
+      "org": "Stiftung Niedersachsen ו־Haus für Medienkunst",
+      "url": "https://www.e-flux.com/announcements/6785727/foundation-of-lower-saxony-grant-for-media-art",
+      "deadline": "2027-02-25",
+      "region": "abroad",
+      "place": "אולדנבורג, גרמניה",
+      "type": "grant",
+      "fee": "free",
+      "feeNote": "",
+      "desc": "שלושה מענקים של 12,500 יורו להפקת עבודת מדיה חדשה, בין יולי לדצמבר 2027, בווידאו, סאונד, רשת או מיצב. נדרשת שהות של חודש לפחות באולדנבורג; לא לסטודנטים.",
+      "tags": [
+        "מענק הפקה"
+      ],
+      "topics": [
+        "video",
+        "sound",
+        "newmedia"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "san-agustin-photo-prize-2027",
+      "title": "פרס הצילום San Agustín",
+      "org": "Café San Agustín",
+      "url": "https://www.sanagustin.com/en/prize/",
+      "deadline": "2027-02-28",
+      "region": "abroad",
+      "place": "ספרד",
+      "type": "prize",
+      "fee": "free",
+      "feeNote": "",
+      "desc": "פרס של 2,000 יורו לסדרת צילומים על מקורות הקפה. ההגשה בלי תשלום ופתוחה לכל הלאומים.",
+      "tags": [
+        "סדרת צילום",
+        "פרס כספי"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "kala-media-arts-2027-28",
+      "title": "מלגת אמנויות מדיה, Kala Art Institute 2027–2028",
+      "org": "Kala Art Institute",
+      "url": "https://www.kala.org/residencies/kalas-media-arts-artist-residence-exhibition-award/",
+      "deadline": "2027-04-01",
+      "region": "abroad",
+      "place": "ברקלי, קליפורניה",
+      "type": "residency",
+      "fee": "paid",
+      "feeNote": "חינם מ־1.1 עד 1.3, אחר כך 25 דולר",
+      "desc": "מלגה לאמני וידאו, סאונד, אנימציה ומיצב מדיה מכל העולם; ההגשה נפתחת ב־1 בינואר. כוללת 3,000 דולר, גישה לסטודיו עד תשעה חודשים, חודש דיור ותערוכה קבוצתית.",
+      "tags": [
+        "מלגה",
+        "תערוכה"
+      ],
+      "topics": [
+        "video",
+        "sound",
+        "newmedia"
+      ],
+      "verified": true,
+      "status": "open",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "2200-residency-2027",
+      "title": "2200, רזידנסי לאמנים בתחילת הדרך 2027",
+      "org": "2200",
+      "url": "https://on-the-move.org/news/2200-2027-residency-emerging-artists-switzerland",
+      "deadline": "2027-05-31",
+      "region": "abroad",
+      "place": "האלפים, שווייץ",
+      "type": "residency",
+      "fee": "free",
+      "feeNote": "",
+      "desc": "רזידנסי של כשלושה חודשים באחד משלושה אתרים בהרי שווייץ, בעיקר לאמנים חזותיים בתחילת הדרך. כולל סטודיו, לינה, 500 פרנק לחודש וליווי.",
+      "tags": [
+        "אמנים צעירים",
+        "לינה"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-21"
     }
   ]
 }
