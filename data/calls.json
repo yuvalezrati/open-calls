@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T05:19:21Z",
+  "updatedAt": "2026-12-23T05:19:40Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -1214,8 +1214,9 @@
         "any"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-11-13"
+      "status": "recurring",
+      "addedAt": "2026-11-13",
+      "lastDeadline": "22.12.26"
     },
     {
       "id": "acc-weimar-studio-2027",
@@ -1727,8 +1728,9 @@
         "any"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-12-04"
+      "status": "recurring",
+      "addedAt": "2026-12-04",
+      "lastDeadline": "19.12.26"
     },
     {
       "id": "studio-18-petah-tikva-2027",
@@ -2198,8 +2200,9 @@
         "photo"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-12-15"
+      "status": "recurring",
+      "addedAt": "2026-12-15",
+      "lastDeadline": "22.12.26"
     },
     {
       "id": "photopolis-cosmos-2027",
@@ -2564,8 +2567,9 @@
         "photo"
       ],
       "verified": true,
-      "status": "open",
-      "addedAt": "2026-12-16"
+      "status": "recurring",
+      "addedAt": "2026-12-16",
+      "lastDeadline": "22.12.26"
     },
     {
       "id": "belfast-photo-festival-2027",
