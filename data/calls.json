@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T05:19:40Z",
+  "updatedAt": "2026-12-24T05:14:46Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -2751,8 +2751,9 @@
         "performance"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-12-16"
+      "status": "recurring",
+      "addedAt": "2026-12-16",
+      "lastDeadline": "23.12.26"
     },
     {
       "id": "fenix-just-a-surface",
