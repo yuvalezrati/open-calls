@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T05:19:35Z",
+  "updatedAt": "2026-12-26T05:19:29Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -3869,6 +3869,32 @@
       "verified": false,
       "status": "open",
       "addedAt": "2026-12-21"
+    },
+    {
+      "id": "binario-gnration-faro-2027",
+      "title": "Binário: רזידנסי ומופע באמנות מדיה 2027",
+      "org": "gnration ו־Teatro das Figuras",
+      "url": "https://teatrodasfiguras.pt/teatro/iniciativas-e-projetos/binario",
+      "deadline": "2026-12-29",
+      "region": "abroad",
+      "place": "בראגה ופארו, פורטוגל",
+      "type": "residency",
+      "fee": "free",
+      "desc": "קול קורא ליצירה פרפורמטיבית בממשק של סאונד, אור, דימוי נע וטכנולוגיה דיגיטלית. הנבחרים מקבלים 10,000 אירו, רזידנסי אמנותי בבראגה ורזידנסי טכני בפארו, ושתי הצגות פומביות.",
+      "tags": [
+        "10,000 אירו",
+        "רזידנסי",
+        "מדיה חדשה"
+      ],
+      "topics": [
+        "performance",
+        "newmedia",
+        "sound",
+        "video"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-26"
     }
   ]
 }
