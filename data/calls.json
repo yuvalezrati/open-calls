@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:19:29Z",
+  "updatedAt": "2026-12-27T05:14:54Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -3895,6 +3895,33 @@
       "verified": false,
       "status": "open",
       "addedAt": "2026-12-26"
+    },
+    {
+      "id": "the-blanc-nyc-residency-2027",
+      "title": "THE BLANC, רזידנסי אמנים בניו יורק 2027–2028",
+      "org": "THE BLANC",
+      "url": "https://www.theblanc.art/artist-residency",
+      "deadline": "2027-02-15",
+      "region": "abroad",
+      "place": "ניו יורק, ארה״ב",
+      "type": "residency",
+      "fee": "paid",
+      "feeNote": "דמי הגשה 25 דולר",
+      "desc": "רזידנסי של 2–3 חודשים במנהטן לאמנים מכל העולם, בין מאי 2027 לאפריל 2028. הנבחרים מקבלים סטודיו מסובסד (ללא מגורים), 500 דולר לחומרים וגישה למוזיאונים ולארכיונים.",
+      "tags": [
+        "רזידנסי",
+        "סטודיו",
+        "500 דולר"
+      ],
+      "topics": [
+        "video",
+        "sound",
+        "newmedia",
+        "any"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-27"
     }
   ]
 }
