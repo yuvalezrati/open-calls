@@ -15,13 +15,13 @@ Residencies, prizes, grants and exhibitions are scattered across dozens of sites
 - **Plan ahead:** calls that return every year move to their own tab, with the last known deadline.
 - **Make it yours:** sign in with Google to pick topics, save calls, mark what you submitted and see which friends applied. Browsing needs no account.
 
-![Signed in: calls matched to your topics, with save and submitted buttons](docs/signed-in.png)
+![Calls matched to your topics, with a saved call and the friends who applied](docs/signed-in.png)
 
 | Pick your topics | On a phone |
 |---|---|
 | <img src="docs/topics.png" alt="Topic picker" width="560"> | <img src="docs/mobile.png" alt="The board on a phone" width="220"> |
 
-<sub>The signed-in screenshots use a demo account.</sub>
+<sub>Screenshots use a demo account; the people shown are made up.</sub>
 
 ## How it updates itself
 
