@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T05:15:02Z",
+  "updatedAt": "2026-12-29T05:20:41Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -3449,8 +3449,9 @@
         "any"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-12-21"
+      "status": "recurring",
+      "addedAt": "2026-12-21",
+      "lastDeadline": "28.12.26"
     },
     {
       "id": "george-town-festival-2027",
