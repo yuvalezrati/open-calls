@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T05:15:23Z",
+  "updatedAt": "2026-12-31T05:14:41Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -147,12 +147,13 @@
         "צילום"
       ],
       "verified": true,
-      "status": "open",
+      "status": "recurring",
       "addedAt": "2026-11-01",
       "topics": [
         "photo",
         "newmedia"
-      ]
+      ],
+      "lastDeadline": "30.12.26"
     },
     {
       "id": "fresh-paint-hachamama",
@@ -1403,8 +1404,9 @@
         "any"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-11-22"
+      "status": "recurring",
+      "addedAt": "2026-11-22",
+      "lastDeadline": "30.12.26"
     },
     {
       "id": "ligeti-center-residency-2027",
@@ -1777,8 +1779,9 @@
         "public"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-12-04"
+      "status": "recurring",
+      "addedAt": "2026-12-04",
+      "lastDeadline": "30.12.26"
     },
     {
       "id": "idea-vila-damer-prize-2027",
@@ -2992,8 +2995,9 @@
         "photo"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-12-17"
+      "status": "recurring",
+      "addedAt": "2026-12-17",
+      "lastDeadline": "30.12.26"
     },
     {
       "id": "vision-unveiled-2027",
@@ -3036,8 +3040,9 @@
         "public"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-12-17"
+      "status": "recurring",
+      "addedAt": "2026-12-17",
+      "lastDeadline": "30.12.26"
     },
     {
       "id": "fluxusmuseum-video-prize-2027",
@@ -3925,6 +3930,28 @@
       "verified": false,
       "status": "open",
       "addedAt": "2026-12-27"
+    },
+    {
+      "id": "filter-photo-context-2027",
+      "title": "Context 2027, תערוכת צילום שנתית",
+      "org": "Filter Photo",
+      "url": "https://www.filterphoto.org/",
+      "deadline": "2027-01-06",
+      "region": "abroad",
+      "place": "שיקגו, ארה״ב",
+      "type": "exhibition",
+      "fee": "unknown",
+      "desc": "קול קורא לתערוכה השנתית של Filter Photo בנושא חופשי, לכל עבודה מבוססת צילום, בשיפוט קייטלין ריאן מ־MoMA. הזוכה בבחירת השופטת מקבלת 500 דולר.",
+      "tags": [
+        "נושא חופשי",
+        "בינלאומי"
+      ],
+      "topics": [
+        "photo"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2026-12-31"
     }
   ]
 }
