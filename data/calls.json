@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T05:14:41Z",
+  "updatedAt": "2027-01-01T05:14:57Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -929,8 +929,9 @@
         "any"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-11-09"
+      "status": "recurring",
+      "addedAt": "2026-11-09",
+      "lastDeadline": "31.12.26"
     },
     {
       "id": "givat-haviva-new-heavens-2027",
@@ -1636,8 +1637,9 @@
         "photo"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-12-01"
+      "status": "recurring",
+      "addedAt": "2026-12-01",
+      "lastDeadline": "31.12.26"
     },
     {
       "id": "wilfrid-israel-coexistence-prize-2027",
@@ -1709,8 +1711,9 @@
         "performance"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-12-03"
+      "status": "recurring",
+      "addedAt": "2026-12-03",
+      "lastDeadline": "31.12.26"
     },
     {
       "id": "benjamin-gallery-new-exhibitions",
@@ -2114,8 +2117,9 @@
         "any"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-12-15"
+      "status": "recurring",
+      "addedAt": "2026-12-15",
+      "lastDeadline": "31.12.26"
     },
     {
       "id": "world-press-photo-2027",
@@ -2225,8 +2229,9 @@
         "photo"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-12-15"
+      "status": "recurring",
+      "addedAt": "2026-12-15",
+      "lastDeadline": "31.12.26"
     },
     {
       "id": "hk-photobook-dummy-2027",
@@ -2547,8 +2552,9 @@
         "any"
       ],
       "verified": true,
-      "status": "open",
-      "addedAt": "2026-12-16"
+      "status": "recurring",
+      "addedAt": "2026-12-16",
+      "lastDeadline": "31.12.26"
     },
     {
       "id": "booooooom-photo-awards-2026",
@@ -2801,8 +2807,9 @@
         "sound"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-12-16"
+      "status": "recurring",
+      "addedAt": "2026-12-16",
+      "lastDeadline": "31.12.26"
     },
     {
       "id": "33-officina-creativa-spring-2027",
@@ -2824,8 +2831,9 @@
         "any"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-12-16"
+      "status": "recurring",
+      "addedAt": "2026-12-16",
+      "lastDeadline": "31.12.26"
     },
     {
       "id": "bw-athens-2027",
@@ -2867,8 +2875,9 @@
         "photo"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-12-17"
+      "status": "recurring",
+      "addedAt": "2026-12-17",
+      "lastDeadline": "31.12.26"
     },
     {
       "id": "decagon-golden-hour",
@@ -3338,8 +3347,9 @@
         "any"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-12-19"
+      "status": "recurring",
+      "addedAt": "2026-12-19",
+      "lastDeadline": "31.12.26"
     },
     {
       "id": "rawground-2027-28-shorts",
@@ -3478,8 +3488,9 @@
         "any"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-12-21"
+      "status": "recurring",
+      "addedAt": "2026-12-21",
+      "lastDeadline": "31.12.26"
     },
     {
       "id": "dows-black-white-2027",
@@ -3952,6 +3963,30 @@
       "verified": false,
       "status": "open",
       "addedAt": "2026-12-31"
+    },
+    {
+      "id": "ditrapano-spring-2027",
+      "title": "רזידנסי אביב 2027, קרן ג׳ינקרלו דיטרפאנו",
+      "org": "The Giancarlo DiTrapano Foundation for Literature and the Arts",
+      "url": "https://www.ditrapanofoundation.com/residencies",
+      "deadline": "2027-01-10",
+      "region": "abroad",
+      "place": "סצה רומאנו, איטליה",
+      "type": "residency",
+      "fee": "paid",
+      "feeNote": "20.50 דולר, אפשר לבקש פטור",
+      "desc": "רזידנסי ממומן במלואו של שבועיים (1–15.5.27) בווילה בסצה רומאנו, לאמנים בכל המדיומים, כותבים ומוזיקאים מכל העולם. כולל טיסה, לינה וארוחות.",
+      "tags": [
+        "ממומן",
+        "לינה",
+        "טיסה"
+      ],
+      "topics": [
+        "any"
+      ],
+      "verified": true,
+      "status": "open",
+      "addedAt": "2027-01-01"
     }
   ]
 }
