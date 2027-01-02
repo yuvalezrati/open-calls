@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T05:14:57Z",
+  "updatedAt": "2027-01-02T05:15:32Z",
   "calls": [
     {
       "id": "arcathens-2027",
@@ -2162,8 +2162,9 @@
         "photo"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-12-15"
+      "status": "recurring",
+      "addedAt": "2026-12-15",
+      "lastDeadline": "1.1.27"
     },
     {
       "id": "earth-photo-2027",
@@ -2784,8 +2785,9 @@
         "video"
       ],
       "verified": true,
-      "status": "open",
-      "addedAt": "2026-12-16"
+      "status": "recurring",
+      "addedAt": "2026-12-16",
+      "lastDeadline": "31.12.26"
     },
     {
       "id": "videosoundarchive-season-18",
@@ -3441,8 +3443,9 @@
         "any"
       ],
       "verified": false,
-      "status": "open",
-      "addedAt": "2026-12-21"
+      "status": "recurring",
+      "addedAt": "2026-12-21",
+      "lastDeadline": "31.12.26"
     },
     {
       "id": "nart-research-fellowship-2027",
@@ -3987,6 +3990,33 @@
       "verified": true,
       "status": "open",
       "addedAt": "2027-01-01"
+    },
+    {
+      "id": "mfah-core-residency-2027-29",
+      "title": "Core Residency Program 2027–2029",
+      "org": "Museum of Fine Arts, Houston (Glassell School of Art)",
+      "url": "https://hyperallergic.com/applications-are-open-for-the-core-residency-program-at-the-museum-of-fine-arts-houston/",
+      "deadline": "2027-01-08",
+      "region": "abroad",
+      "place": "יוסטון, ארה״ב",
+      "type": "residency",
+      "fee": "paid",
+      "feeNote": "דמי הגשה 12$",
+      "desc": "רזידנסי בן שנתיים (ספטמבר 2027 – יולי 2029) לאמנים בתחילת דרכם ולכותבי ביקורת. כולל סטודיו פרטי, ביקורי סטודיו, גישה לסדנאות ייצור ולאוספי המוזיאון, ולפי הדיווח מלגה של 50,000$ לשנה.",
+      "tags": [
+        "רזידנסי ממומן",
+        "שנתיים"
+      ],
+      "topics": [
+        "any",
+        "photo",
+        "video",
+        "painting",
+        "sculpture"
+      ],
+      "verified": false,
+      "status": "open",
+      "addedAt": "2027-01-02"
     }
   ]
 }
